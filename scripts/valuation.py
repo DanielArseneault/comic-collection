@@ -105,7 +105,7 @@ for g in groups:
         for issue in issues:
             k=None
             for t,mp in keymap.items():
-                if g['title'].lower().startswith(t) and issue in mp and ('annual' not in g['title'].lower() or 'annual' in t):
+                if (g['title'].lower().startswith(t) or g['title'].lower().startswith('the '+t)) and issue in mp and ('annual' not in g['title'].lower() or 'annual' in t):
                     # Wolverine limited only (descriptor check), Elektra etc.
                     if t=='wolverine' and 'limited' not in (h['descriptor'] or '').lower() and g['unique_issues']>4: continue
                     k=mp[issue]; break
@@ -122,7 +122,7 @@ for g in groups:
             extra={'two':1,'three':2,'four':3}[word]; issue=int(num)
             k=None
             for t,mp in keymap.items():
-                if g['title'].lower().startswith(t) and issue in mp and ('annual' not in g['title'].lower() or 'annual' in t): k=mp[issue]; break
+                if (g['title'].lower().startswith(t) or g['title'].lower().startswith('the '+t)) and issue in mp and ('annual' not in g['title'].lower() or 'annual' in t): k=mp[issue]; break
             vals=k[:3] if k else tier(g,h,issue)
             lo+=vals[0]*extra; mid+=vals[1]*extra; hi+=vals[2]*extra
     out.append({**{k:g[k] for k in ('id','title','publisher','boxes','issues_summary','cover_id')},
