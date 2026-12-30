@@ -56,6 +56,16 @@ select{background:var(--panel2);color:var(--text);border:1px solid #34343f;borde
 .spot img{height:170px;aspect-ratio:2/3;object-fit:cover;border-radius:10px;display:block}
 .spot small{display:block;margin-top:5px;color:var(--muted);max-width:113px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 footer{color:var(--muted);text-align:center;padding:24px;font-size:13px}
+.valtotal{font-size:44px;font-weight:800}.valrange{color:var(--muted);margin:4px 0 14px}
+.rangebar{height:12px;background:#23232d;border-radius:7px;position:relative;margin:10px 0 22px}
+.rangebar i{position:absolute;top:-4px;width:4px;height:20px;background:var(--accent);border-radius:2px}
+.barrow{display:grid;grid-template-columns:150px 1fr 90px;gap:10px;align-items:center;margin:7px 0;font-size:14px}
+.barrow .bar{height:16px;background:#23232d;border-radius:5px;overflow:hidden}.barrow .bar i{display:block;height:100%;background:var(--accent)}
+.toprow{display:grid;grid-template-columns:34px 44px 1fr auto;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid #23232d;cursor:pointer;background:none;border-left:0;border-right:0;border-top:0;color:var(--text);width:100%;text-align:left;font:inherit}
+.toprow img{width:44px;aspect-ratio:2/3;object-fit:cover;border-radius:5px}
+.panel{background:var(--panel);border:1px solid #2c2c38;border-radius:14px;padding:16px;margin:14px 0}
+@media(max-width:640px){.barrow{grid-template-columns:104px 1fr 74px}.valtotal{font-size:34px}}
+@media(max-width:640px){.detail{grid-template-columns:1fr!important}.detail>img{max-width:260px;margin:0 auto;width:100%}}
 </style>
 </head>
 <body>
@@ -117,6 +127,7 @@ function grid(items,inBox){return items.length?`<div class="grid">${sorted(items
 function render(){
   const term=q.value.trim();
   if(view.kind==='detail'){renderDetail();return;}
+  if(view.kind==='valuation'&&!q.value.trim()){renderValuation();return;}
   if(term){
     const pool=view.kind==='collection'?view.col.items:G;
     const res=pool.filter(g=>matches(g,term));
@@ -180,6 +191,8 @@ function renderDetail(){
       <dt>Issues owned</dt><dd>#${esc(g.issues_summary)} (${g.unique_issues} unique, ~${g.est_issues} counting duplicates)</dd>
       <dt>Publisher</dt><dd>${esc(g.publisher)}${g.publisher_listed.join()!==g.publisher?' <small style="color:var(--muted)">(listed as '+esc(g.publisher_listed.join(', '))+' in spreadsheet)</small>':''}</dd>
     </dl>
+    ${VMAP[g.id]?`<h3>Value (raw, USD)</h3><p style="font-size:20px"><b>${money(VMAP[g.id].value_mid)}</b> <small style="color:var(--muted)">range ${money(VMAP[g.id].value_low)}–${money(VMAP[g.id].value_high)}</small></p>
+    ${VMAP[g.id].keys.map(k=>`<p style="color:var(--muted)">Key: #${k.issue} ~${money(k.mid)} (${money(k.low)}–${money(k.high)})${k.note?' · '+esc(k.note):''} · <a href="${esc(k.source)}" target="_blank" rel="noopener">source</a></p>`).join('')}`:''}
     <h3>Where they live</h3>
     <table class="holdings"><thead><tr><th>Issues</th><th>Box</th><th>Copies</th><th></th></tr></thead><tbody>
     ${g.holdings.map(h=>`<tr><td>#${esc(h.issues)}</td><td><span class="badge" style="background:${BOXCOLORS[h.box]};color:#111">Box ${h.box}</span></td><td>${h.qty}</td>
@@ -191,6 +204,50 @@ function renderDetail(){
   </div></div></main>`;
   window.scrollTo(0,0);
 }
+
+const V=window.VALUATION, VMAP={}; (V?V.titles:[]).forEach(t=>VMAP[t.id]=t);
+const money=n=>'$'+Math.round(n).toLocaleString();
+function openValuation(){view={kind:'valuation'};q.value='';render();window.scrollTo(0,0);}
+function renderValuation(){
+  const t=V.total, cad=n=>money(n*V.cad_rate);
+  const top=V.titles.slice(0,20), maxMid=top[0].value_mid;
+  const byPub={}, byBox={1:0,2:0,3:0,4:0,5:0};
+  V.titles.forEach(x=>{byPub[x.publisher]=(byPub[x.publisher]||0)+x.value_mid;
+    const g=G.find(g=>g.id===x.id); if(g){const per=x.value_mid/Math.max(1,g.holdings.length);
+      g.holdings.forEach(h=>byBox[h.box]+=per);}});
+  const pubs=Object.entries(byPub).sort((a,b)=>b[1]-a[1]).slice(0,8);
+  const conc=Math.round(V.titles.slice(0,10).reduce((a,x)=>a+x.value_mid,0)/t.value_mid*100);
+  const buckets=[[0,5],[5,10],[10,20],[20,40],[40,80],[80,1e9]];
+  const hist=buckets.map(([a,b])=>V.titles.filter(x=>x.value_mid>=a&&x.value_mid<b).length);
+  const histMax=Math.max(...hist);
+  app.innerHTML=`<main><div class="backbar"><button class="btn" onclick="goHome()">← Collections</button><span class="where">Valuation</span>
+  <span class="count">raw / ungraded · ${V.as_of}</span></div>
+  <div class="panel"><div class="valtotal">${money(t.value_mid)} <small style="font-size:18px;color:var(--muted)">USD mid · ${cad(t.value_mid)} CAD</small></div>
+  <div class="valrange">Range ${money(t.value_low)} – ${money(t.value_high)} USD (${cad(t.value_low)} – ${cad(t.value_high)} CAD) depending on condition.
+  Top 10 titles = ${conc}% of value. Bulk liquidation would fetch far less: common mid-80s books trade at $0.10–0.63/book in long-box lots.</div>
+  <div class="rangebar"><i style="left:${(t.value_mid-t.value_low)/(t.value_high-t.value_low)*100}%"></i></div>
+  <p style="color:var(--muted)">Method: key issues priced individually from PriceCharting / GoCollect / eBay sold (source links on each comic);
+  commons tiered by publisher/era/type. Low = VG/FN quick sale, high = VF/NM raw. Canadian Price Variants (75¢/95¢ cover) can add a real premium — check X-Factor #6, Transformers #1 and the Star titles.</p></div>
+  <h2>Top 20 titles</h2>
+  ${top.map((x,i)=>`<button class="toprow" onclick="openDetail(${x.id})"><b>${i+1}</b><img src="${C[x.cover_id]||''}" alt="">
+    <span><b>${esc(x.title)}</b> <small style="color:var(--muted)">#${esc(x.issues_summary)} · ${esc(x.publisher)}</small>
+    <span class="bar" style="display:block;height:8px;background:#23232d;border-radius:4px;margin-top:5px"><i style="display:block;height:100%;width:${x.value_mid/maxMid*100}%;background:var(--accent);border-radius:4px"></i></span></span>
+    <span style="text-align:right"><b>${money(x.value_mid)}</b><br><small style="color:var(--muted)">${money(x.value_low)}–${money(x.value_high)}</small></span></button>`).join('')}
+  <div class="panel"><h2 style="margin-top:0">Value by publisher</h2>
+  ${pubs.map(([p,v])=>`<div class="barrow"><span>${esc(p)}</span><span class="bar"><i style="width:${v/pubs[0][1]*100}%"></i></span><b>${money(v)}</b></div>`).join('')}
+  <h2>Value by box</h2>
+  ${Object.entries(byBox).map(([b,v])=>`<div class="barrow"><span>Box ${b}</span><span class="bar"><i style="width:${v/Math.max(...Object.values(byBox))*100}%;background:${BOXCOLORS[b]}"></i></span><b>${money(v)}</b></div>`).join('')}
+  <h2>Titles by value</h2>
+  ${buckets.map(([a,b],i)=>`<div class="barrow"><span>${b>1e8?'$80+':'$'+a+'–'+b}</span><span class="bar"><i style="width:${hist[i]/histMax*100}%"></i></span><b>${hist[i]}</b></div>`).join('')}</div>
+  <div class="panel"><h2 style="margin-top:0">Trending</h2>
+  <p>🔥 <b>Secret Wars spiking</b> Dec 2026 on Avengers: Doomsday — #8 +30% in a month to ~$260 raw, #1 +67% in 3 months. Spike prices; retracement risk.</p>
+  <p>📈 <b>Wolverine #1</b> (1982) rising, ~$120 raw. <b>Firestar #1</b> quietly up. Star toy tie-ins (Thundercats, MOTU) outperforming DC/Epic launches.</p>
+  <p>📉 <b>Copper Age overall:</b> GoCollect index −5.3% in 2025, modest 2026 recovery, slight late-2026 softening. X-Factor #5/#6 cooling after Apocalypse hype; Frank Miller books spiked in December and are cooling.</p>
+  <p style="color:var(--muted)">Sources: <a href="https://gocollect.com/blog/cpi-2025-year-in-review" target="_blank" rel="noopener">GoCollect CPI 2025</a> ·
+  <a href="https://gocollect.com/blog/collectible-price-index-review-late-november-2026" target="_blank" rel="noopener">CPI late Nov 2026</a> ·
+  PriceCharting sold aggregates, Dec 2026.</p></div></main>`;
+}
+
 let savedScroll=0;
 function openCollection(key){view={kind:'collection',col:COLLECTIONS.find(c=>c.key===key)};q.value='';render();window.scrollTo(0,0);}
 function goHome(){view={kind:'home'};q.value='';render();window.scrollTo(0,0);}
