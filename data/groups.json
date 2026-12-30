@@ -25,7 +25,11 @@
     "series_as_listed": "'mazing man"
    }
   ],
-  "id": 1
+  "id": 1,
+  "years": "1986",
+  "format": "Ongoing",
+  "creators": "Bob Rozakis & Stephen DeStefano",
+  "key_note": ""
  },
  {
   "key": "2010",
@@ -53,7 +57,11 @@
     "series_as_listed": "2010 (two issue limited series)"
    }
   ],
-  "id": 2
+  "id": 2,
+  "years": "1984",
+  "format": "Limited series",
+  "creators": "J.M. DeMatteis",
+  "key_note": "Movie adaptation"
  },
  {
   "key": "action comics",
@@ -81,7 +89,11 @@
     "series_as_listed": "Action Comics"
    }
   ],
-  "id": 3
+  "id": 3,
+  "years": "1983",
+  "format": "Ongoing",
+  "creators": "Marv Wolfman / Curt Swan",
+  "key_note": "First appearance of Lex Luthor's warsuit"
  },
  {
   "key": "adventures of the outsiders",
@@ -109,7 +121,11 @@
     "series_as_listed": "Adventures of the Outsiders"
    }
   ],
-  "id": 4
+  "id": 4,
+  "years": "1986",
+  "format": "Ongoing",
+  "creators": "Mike W. Barr / Jim Aparo",
+  "key_note": "Batman and the Outsiders retitled"
  },
  {
   "key": "alien encounters",
@@ -137,7 +153,11 @@
     "series_as_listed": "Alien Encounters"
    }
   ],
-  "id": 5
+  "id": 5,
+  "years": "1985",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "alien worlds",
@@ -165,7 +185,11 @@
     "series_as_listed": "Alien Worlds"
    }
   ],
-  "id": 6
+  "id": 6,
+  "years": "1982",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "alpha flight",
@@ -203,7 +227,11 @@
     "series_as_listed": "Alpha Flight"
    }
   ],
-  "id": 7
+  "id": 7,
+  "years": "1983\u20131986",
+  "format": "Ongoing",
+  "creators": "John Byrne",
+  "key_note": "#1 first Alpha Flight solo series"
  },
  {
   "key": "alpha flight annual",
@@ -231,7 +259,11 @@
     "series_as_listed": "Alpha Flight, annual"
    }
   ],
-  "id": 8
+  "id": 8,
+  "years": "1986",
+  "format": "Annual",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "amazing high adventure",
@@ -259,7 +291,11 @@
     "series_as_listed": "Amazing High Adventure"
    }
   ],
-  "id": 9
+  "id": 9,
+  "years": "1984",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "ambush bug",
@@ -287,7 +323,11 @@
     "series_as_listed": "Ambush Bug (four part mini series)"
    }
   ],
-  "id": 10
+  "id": 10,
+  "years": "1985",
+  "format": "Limited series",
+  "creators": "Keith Giffen / Robert Loren Fleming",
+  "key_note": ""
  },
  {
   "key": "america vs the justice society",
@@ -315,7 +355,11 @@
     "series_as_listed": "America vs The Justice Society (four part mini series)"
    }
   ],
-  "id": 11
+  "id": 11,
+  "years": "1985",
+  "format": "Limited series",
+  "creators": "Roy Thomas",
+  "key_note": ""
  },
  {
   "key": "americomics",
@@ -343,7 +387,11 @@
     "series_as_listed": "Americomics (Shade)"
    }
   ],
-  "id": 12
+  "id": 12,
+  "years": "1983",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "amethyst",
@@ -391,7 +439,11 @@
     "series_as_listed": "Amethyst"
    }
   ],
-  "id": 13
+  "id": 13,
+  "years": "1983\u20131986",
+  "format": "Ongoing",
+  "creators": "Dan Mishkin, Gary Cohn & Ernie Col\u00f3n",
+  "key_note": ""
  },
  {
   "key": "amethyst, annual",
@@ -419,7 +471,11 @@
     "series_as_listed": "Amethyst, Annual"
    }
   ],
-  "id": 14
+  "id": 14,
+  "years": "c. 1984",
+  "format": "Annual",
+  "creators": "Dan Mishkin, Gary Cohn & Ernie Col\u00f3n",
+  "key_note": ""
  },
  {
   "key": "amethyst, special",
@@ -447,7 +503,11 @@
     "series_as_listed": "Amethyst, Special"
    }
   ],
-  "id": 15
+  "id": 15,
+  "years": "1986",
+  "format": "One-shot",
+  "creators": "Keith Giffen / Ernie Col\u00f3n",
+  "key_note": ""
  },
  {
   "key": "angel love",
@@ -475,7 +535,11 @@
     "series_as_listed": "Angel Love"
    }
   ],
-  "id": 16
+  "id": 16,
+  "years": "1986",
+  "format": "Limited series",
+  "creators": "Barbara Slate",
+  "key_note": ""
  },
  {
   "key": "aquaman",
@@ -503,7 +567,11 @@
     "series_as_listed": "Aquaman (four part mini series)"
    }
   ],
-  "id": 17
+  "id": 17,
+  "years": "1986",
+  "format": "Limited series",
+  "creators": "Neal Pozner & Craig Hamilton",
+  "key_note": ""
  },
  {
   "key": "archie at riverdale high",
@@ -531,7 +599,11 @@
     "series_as_listed": "Archie at Riverdale High"
    }
   ],
-  "id": 18
+  "id": 18,
+  "years": "c. 1985",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "arion lord of atlantis",
@@ -559,7 +631,11 @@
     "series_as_listed": "Arion Lord of Atlantis"
    }
   ],
-  "id": 19
+  "id": 19,
+  "years": "1982\u20131985",
+  "format": "Ongoing",
+  "creators": "Paul Kupperberg & Jan Duursema",
+  "key_note": ""
  },
  {
   "key": "arion lord of atlantis, special",
@@ -587,7 +663,11 @@
     "series_as_listed": "Arion Lord of Atlantis, Special"
    }
   ],
-  "id": 20
+  "id": 20,
+  "years": "1985",
+  "format": "One-shot",
+  "creators": "Paul Kupperberg & Jan Duursema",
+  "key_note": ""
  },
  {
   "key": "avengers annual",
@@ -615,7 +695,11 @@
     "series_as_listed": "Avengers Annual"
    }
   ],
-  "id": 21
+  "id": 21,
+  "years": "1984",
+  "format": "Annual",
+  "creators": "Roger Stern / Steve Ditko",
+  "key_note": ""
  },
  {
   "key": "aztec ace",
@@ -643,7 +727,11 @@
     "series_as_listed": "Aztec Ace"
    }
   ],
-  "id": 22
+  "id": 22,
+  "years": "1984",
+  "format": "Ongoing",
+  "creators": "Doug Moench / Michael Hern\u00e1ndez",
+  "key_note": ""
  },
  {
   "key": "balder the brave",
@@ -671,7 +759,11 @@
     "series_as_listed": "Balder the Brave"
    }
   ],
-  "id": 23
+  "id": 23,
+  "years": "1985\u20131986",
+  "format": "Limited series",
+  "creators": "Walt Simonson",
+  "key_note": ""
  },
  {
   "key": "batman",
@@ -699,7 +791,11 @@
     "series_as_listed": "Batman"
    }
   ],
-  "id": 24
+  "id": 24,
+  "years": "1986",
+  "format": "Ongoing",
+  "creators": "Doug Moench",
+  "key_note": "Anniversary issue"
  },
  {
   "key": "batman and the outsiders",
@@ -737,7 +833,11 @@
     "series_as_listed": "Batman and the Outsiders"
    }
   ],
-  "id": 25
+  "id": 25,
+  "years": "1983\u20131986",
+  "format": "Ongoing",
+  "creators": "Mike W. Barr & Jim Aparo",
+  "key_note": "#1 first Outsiders team series"
  },
  {
   "key": "batman and the outsiders annual",
@@ -775,7 +875,11 @@
     "series_as_listed": "Batman and the Outsiders-Annual"
    }
   ],
-  "id": 26
+  "id": 26,
+  "years": "1984\u20131985",
+  "format": "Annual",
+  "creators": "Mike W. Barr & Jim Aparo",
+  "key_note": ""
  },
  {
   "key": "batman annual",
@@ -803,7 +907,11 @@
     "series_as_listed": "Batman Annual"
    }
   ],
-  "id": 27
+  "id": 27,
+  "years": "1985",
+  "format": "Annual",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "batman special",
@@ -831,7 +939,11 @@
     "series_as_listed": "Batman Special"
    }
   ],
-  "id": 28
+  "id": 28,
+  "years": "1984",
+  "format": "One-shot",
+  "creators": "Mike W. Barr / Michael Golden",
+  "key_note": "First appearance of the Wrath"
  },
  {
   "key": "batman-the dark knight",
@@ -859,7 +971,11 @@
     "series_as_listed": "Batman-The Dark Knight"
    }
   ],
-  "id": 29
+  "id": 29,
+  "years": "1986",
+  "format": "Limited series",
+  "creators": "Frank Miller",
+  "key_note": "Landmark Batman story"
  },
  {
   "key": "beauty and the beast",
@@ -887,7 +1003,11 @@
     "series_as_listed": "Beauty and the Beast, four issue limited series"
    }
   ],
-  "id": 30
+  "id": 30,
+  "years": "1984\u20131985",
+  "format": "Limited series",
+  "creators": "Ann Nocenti & Don Perlin",
+  "key_note": ""
  },
  {
   "key": "black diamond",
@@ -915,7 +1035,11 @@
     "series_as_listed": "Black Diamond"
    }
   ],
-  "id": 31
+  "id": 31,
+  "years": "c. 1983",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "blade runner",
@@ -943,7 +1067,11 @@
     "series_as_listed": "Blade Runner"
    }
   ],
-  "id": 32
+  "id": 32,
+  "years": "1982",
+  "format": "Limited series",
+  "creators": "Archie Goodwin & Al Williamson",
+  "key_note": "Movie adaptation"
  },
  {
   "key": "blue beetle",
@@ -971,7 +1099,11 @@
     "series_as_listed": "Blue Beetle"
    }
   ],
-  "id": 33
+  "id": 33,
+  "years": "1986",
+  "format": "Ongoing",
+  "creators": "Len Wein / Paris Cullins",
+  "key_note": "Ted Kord's first solo series"
  },
  {
   "key": "blue devil",
@@ -999,7 +1131,11 @@
     "series_as_listed": "Blue Devil"
    }
   ],
-  "id": 34
+  "id": 34,
+  "years": "1984",
+  "format": "Ongoing",
+  "creators": "Dan Mishkin, Gary Cohn / Paris Cullins",
+  "key_note": ""
  },
  {
   "key": "booster gold",
@@ -1027,7 +1163,11 @@
     "series_as_listed": "Booster Gold"
    }
   ],
-  "id": 35
+  "id": 35,
+  "years": "1986",
+  "format": "Ongoing",
+  "creators": "Dan Jurgens",
+  "key_note": "First appearance of Booster Gold"
  },
  {
   "key": "buckaroo banzai",
@@ -1055,7 +1195,11 @@
     "series_as_listed": "Buckaroo Banzai (two issue limited series)"
    }
   ],
-  "id": 36
+  "id": 36,
+  "years": "1984",
+  "format": "Limited series",
+  "creators": "",
+  "key_note": "Movie adaptation"
  },
  {
   "key": "cap'n quick and a foozle",
@@ -1083,7 +1227,11 @@
     "series_as_listed": "Cap'n Quick and a Foozle"
    }
   ],
-  "id": 37
+  "id": 37,
+  "years": "1984",
+  "format": "One-shot",
+  "creators": "Marshall Rogers",
+  "key_note": ""
  },
  {
   "key": "captain america",
@@ -1131,7 +1279,11 @@
     "series_as_listed": "Captain America"
    }
   ],
-  "id": 38
+  "id": 38,
+  "years": "1984\u20131990",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": "#300 anniversary issue"
  },
  {
   "key": "captain carrot and his amazing zoo crew",
@@ -1159,7 +1311,11 @@
     "series_as_listed": "Captain Carrot and his Amazing Zoo Crew"
    }
   ],
-  "id": 39
+  "id": 39,
+  "years": "1982",
+  "format": "Ongoing",
+  "creators": "Roy Thomas / Scott Shaw",
+  "key_note": ""
  },
  {
   "key": "chaos prince of madness",
@@ -1187,7 +1343,11 @@
     "series_as_listed": "Chaos Prince of Madness"
    }
   ],
-  "id": 40
+  "id": 40,
+  "years": "1983\u20131984",
+  "format": "Limited series",
+  "creators": "Peter Gillis / Howard Chaykin",
+  "key_note": "Warp Special; first appearance of Cynosure"
  },
  {
   "key": "classic x-men",
@@ -1215,7 +1375,11 @@
     "series_as_listed": "Classic X-Men"
    }
   ],
-  "id": 41
+  "id": 41,
+  "years": "1986",
+  "format": "Ongoing",
+  "creators": "Chris Claremont & John Byrne (reprints)",
+  "key_note": ""
  },
  {
   "key": "cloak and dagger",
@@ -1263,7 +1427,11 @@
     "series_as_listed": "Cloak and Dagger (four issue limited series)"
    }
   ],
-  "id": 42
+  "id": 42,
+  "years": "1983, 1985\u20131986",
+  "format": "Ongoing",
+  "creators": "Bill Mantlo & Ed Hannigan",
+  "key_note": "First Cloak and Dagger solo series"
  },
  {
   "key": "conan the barbarian",
@@ -1291,7 +1459,11 @@
     "series_as_listed": "Conan the Barbarian"
    }
   ],
-  "id": 43
+  "id": 43,
+  "years": "1985",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "conan the barbarian annual",
@@ -1319,7 +1491,11 @@
     "series_as_listed": "Conan the Barbarian Annual"
    }
   ],
-  "id": 44
+  "id": 44,
+  "years": "1984",
+  "format": "Annual",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "conan the destroyer",
@@ -1347,7 +1523,11 @@
     "series_as_listed": "Conan the Destroyer, two issue limited series"
    }
   ],
-  "id": 45
+  "id": 45,
+  "years": "1984",
+  "format": "Limited series",
+  "creators": "Michael Fleisher / John Buscema",
+  "key_note": "Movie adaptation"
  },
  {
   "key": "conqueror of the barren earth",
@@ -1375,7 +1555,11 @@
     "series_as_listed": "Conquerer of the Barren Earth (four part mini series)"
    }
   ],
-  "id": 46
+  "id": 46,
+  "years": "1985",
+  "format": "Limited series",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "coyote",
@@ -1403,7 +1587,11 @@
     "series_as_listed": "Coyote"
    }
   ],
-  "id": 47
+  "id": 47,
+  "years": "1983",
+  "format": "Ongoing",
+  "creators": "Steve Englehart & Steve Leialoha",
+  "key_note": ""
  },
  {
   "key": "crash ryan",
@@ -1431,7 +1619,11 @@
     "series_as_listed": "Crash Ryan, four issue limited series"
    }
   ],
-  "id": 48
+  "id": 48,
+  "years": "1984\u20131985",
+  "format": "Limited series",
+  "creators": "Ron Harris",
+  "key_note": ""
  },
  {
   "key": "crisis on infinite earths",
@@ -1459,7 +1651,11 @@
     "series_as_listed": "Crisis on Infinite Earths"
    }
   ],
-  "id": 49
+  "id": 49,
+  "years": "1985\u20131986",
+  "format": "Limited series",
+  "creators": "Marv Wolfman & George P\u00e9rez",
+  "key_note": "Landmark DC Universe reboot; deaths of Supergirl (#7) and Flash (#8)"
  },
  {
   "key": "crossfire",
@@ -1487,7 +1683,11 @@
     "series_as_listed": "Crossfire"
    }
   ],
-  "id": 50
+  "id": 50,
+  "years": "1984",
+  "format": "Ongoing",
+  "creators": "Mark Evanier & Dan Spiegle",
+  "key_note": ""
  },
  {
   "key": "dakota north",
@@ -1515,7 +1715,11 @@
     "series_as_listed": "Dakota North"
    }
   ],
-  "id": 51
+  "id": 51,
+  "years": "1986",
+  "format": "Ongoing",
+  "creators": "Martha Thomases / Tony Salmons",
+  "key_note": "First appearance of Dakota North"
  },
  {
   "key": "daredevil",
@@ -1543,7 +1747,11 @@
     "series_as_listed": "Daredevil"
    }
   ],
-  "id": 52
+  "id": 52,
+  "years": "1985",
+  "format": "Ongoing",
+  "creators": "Denny O'Neil / David Mazzucchelli",
+  "key_note": ""
  },
  {
   "key": "dazzler",
@@ -1581,7 +1789,11 @@
     "series_as_listed": "Dazzler"
    }
   ],
-  "id": 53
+  "id": 53,
+  "years": "1982, 1985\u20131986",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": "Final issue #42"
  },
  {
   "key": "dc comics presents superman and amethyst",
@@ -1609,7 +1821,11 @@
     "series_as_listed": "DC Comics Presents Superman and Amethyst"
    }
   ],
-  "id": 54
+  "id": 54,
+  "years": "1983",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "deadman",
@@ -1637,7 +1853,11 @@
     "series_as_listed": "Deadman"
    }
   ],
-  "id": 55
+  "id": 55,
+  "years": "1985",
+  "format": "Limited series",
+  "creators": "",
+  "key_note": "Reprints the classic Neal Adams Deadman stories"
  },
  {
   "key": "detective comics",
@@ -1675,7 +1895,11 @@
     "series_as_listed": "Detective Comics"
    }
   ],
-  "id": 56
+  "id": 56,
+  "years": "1983\u20131985",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "detectives inc.",
@@ -1713,7 +1937,11 @@
     "series_as_listed": "Detectives Inc."
    }
   ],
-  "id": 57
+  "id": 57,
+  "years": "1980, 1985",
+  "format": "Graphic novel",
+  "creators": "Don McGregor / Marshall Rogers, Gene Colan",
+  "key_note": ""
  },
  {
   "key": "dnagents",
@@ -1741,7 +1969,11 @@
     "series_as_listed": "DNAgents"
    }
   ],
-  "id": 58
+  "id": 58,
+  "years": "1983",
+  "format": "Ongoing",
+  "creators": "Mark Evanier / Will Meugniot",
+  "key_note": ""
  },
  {
   "key": "doctor strange",
@@ -1769,7 +2001,11 @@
     "series_as_listed": "Doctor Strange"
    }
   ],
-  "id": 59
+  "id": 59,
+  "years": "1985",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "doctor who",
@@ -1797,7 +2033,11 @@
     "series_as_listed": "Doctor Who"
    }
   ],
-  "id": 60
+  "id": 60,
+  "years": "1984",
+  "format": "Ongoing",
+  "creators": "Dave Gibbons (reprints)",
+  "key_note": ""
  },
  {
   "key": "dreadstar and company",
@@ -1825,7 +2065,11 @@
     "series_as_listed": "Dreadstar and Company"
    }
   ],
-  "id": 61
+  "id": 61,
+  "years": "1985",
+  "format": "One-shot",
+  "creators": "Jim Starlin",
+  "key_note": ""
  },
  {
   "key": "dune",
@@ -1853,7 +2097,11 @@
     "series_as_listed": "Dune"
    }
   ],
-  "id": 62
+  "id": 62,
+  "years": "1985",
+  "format": "Limited series",
+  "creators": "",
+  "key_note": "Movie adaptation"
  },
  {
   "key": "electric warrior",
@@ -1881,7 +2129,11 @@
     "series_as_listed": "Electric Warrior"
    }
   ],
-  "id": 63
+  "id": 63,
+  "years": "1986",
+  "format": "Ongoing",
+  "creators": "Doug Moench / Jim Baikie",
+  "key_note": ""
  },
  {
   "key": "elektra",
@@ -1909,7 +2161,11 @@
     "series_as_listed": "Elektra (eight issue limited series)"
    }
   ],
-  "id": 64
+  "id": 64,
+  "years": "1986",
+  "format": "Limited series",
+  "creators": "Frank Miller / Bill Sienkiewicz",
+  "key_note": "Elektra: Assassin"
  },
  {
   "key": "elfquest",
@@ -1937,7 +2193,11 @@
     "series_as_listed": "Elfquest"
    }
   ],
-  "id": 65
+  "id": 65,
+  "years": "1985\u20131986",
+  "format": "Ongoing",
+  "creators": "Wendy & Richard Pini",
+  "key_note": "Colour reprint of Elfquest"
  },
  {
   "key": "elric",
@@ -1965,7 +2225,11 @@
     "series_as_listed": "Elric (seven issue limited series)"
    }
   ],
-  "id": 66
+  "id": 66,
+  "years": "1983\u20131984",
+  "format": "Limited series",
+  "creators": "Roy Thomas & P. Craig Russell",
+  "key_note": "Michael Moorcock adaptation"
  },
  {
   "key": "elric",
@@ -1993,7 +2257,11 @@
     "series_as_listed": "Elric"
    }
   ],
-  "id": 67
+  "id": 67,
+  "years": "1983",
+  "format": "Limited series",
+  "creators": "Roy Thomas & P. Craig Russell",
+  "key_note": "Adaptation of Michael Moorcock's Elric"
  },
  {
   "key": "elvira's house of mystery",
@@ -2021,7 +2289,11 @@
     "series_as_listed": "Elvira's House of Mystery"
    }
   ],
-  "id": 68
+  "id": 68,
+  "years": "1986",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": "#1 Brian Bolland cover"
  },
  {
   "key": "ewoks",
@@ -2049,7 +2321,11 @@
     "series_as_listed": "Ewoks"
    }
   ],
-  "id": 69
+  "id": 69,
+  "years": "1985",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": "Star Comics toy/movie tie-in"
  },
  {
   "key": "fantastic four",
@@ -2096,7 +2372,11 @@
     "series_as_listed": "Fantastic Four"
    }
   ],
-  "id": 70
+  "id": 70,
+  "years": "1983\u20131986",
+  "format": "Ongoing",
+  "creators": "John Byrne",
+  "key_note": ""
  },
  {
   "key": "fantastic four annual",
@@ -2124,7 +2404,11 @@
     "series_as_listed": "Fantastic Four Annual"
    }
   ],
-  "id": 71
+  "id": 71,
+  "years": "1983",
+  "format": "Annual",
+  "creators": "John Byrne",
+  "key_note": ""
  },
  {
   "key": "fantastic four, special",
@@ -2152,7 +2436,11 @@
     "series_as_listed": "Fantastic Four, Special"
    }
   ],
-  "id": 72
+  "id": 72,
+  "years": "c. 1984",
+  "format": "One-shot",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "firestar",
@@ -2180,7 +2468,11 @@
     "series_as_listed": "Firestar (four issue limited series)"
    }
   ],
-  "id": 73
+  "id": 73,
+  "years": "1986",
+  "format": "Limited series",
+  "creators": "Tom DeFalco & Mary Wilshire",
+  "key_note": "First Firestar solo series"
  },
  {
   "key": "firestorm",
@@ -2218,7 +2510,11 @@
     "series_as_listed": "Firestorm"
    }
   ],
-  "id": 74
+  "id": 74,
+  "years": "1982\u20131986",
+  "format": "Ongoing",
+  "creators": "Gerry Conway & Pat Broderick",
+  "key_note": ""
  },
  {
   "key": "firestorm, annual",
@@ -2256,7 +2552,11 @@
     "series_as_listed": "Firestorm, Annual"
    }
   ],
-  "id": 75
+  "id": 75,
+  "years": "1983\u20131986",
+  "format": "Annual",
+  "creators": "Gerry Conway",
+  "key_note": ""
  },
  {
   "key": "flash",
@@ -2284,7 +2584,11 @@
     "series_as_listed": "Flash"
    }
   ],
-  "id": 76
+  "id": 76,
+  "years": "1985",
+  "format": "Ongoing",
+  "creators": "Cary Bates / Carmine Infantino",
+  "key_note": "Final issue of the series"
  },
  {
   "key": "fraggle rock",
@@ -2312,7 +2616,11 @@
     "series_as_listed": "Fraggle Rock"
    }
   ],
-  "id": 77
+  "id": 77,
+  "years": "1985",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "funny stuff stocking stuffer",
@@ -2340,7 +2648,11 @@
     "series_as_listed": "Funny Stuff Stocking Stuffer"
    }
   ],
-  "id": 78
+  "id": 78,
+  "years": "1985",
+  "format": "One-shot",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "g.i. combat",
@@ -2368,7 +2680,11 @@
     "series_as_listed": "GI Combat"
    }
   ],
-  "id": 79
+  "id": 79,
+  "years": "1983",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "g.i. joe special missions",
@@ -2396,7 +2712,11 @@
     "series_as_listed": "GI Joe Special Missions"
    }
   ],
-  "id": 80
+  "id": 80,
+  "years": "1986",
+  "format": "Ongoing",
+  "creators": "Larry Hama",
+  "key_note": ""
  },
  {
   "key": "g.i. joe yearbook",
@@ -2424,7 +2744,11 @@
     "series_as_listed": "GI Joe Yearbook"
    }
   ],
-  "id": 81
+  "id": 81,
+  "years": "1985",
+  "format": "Annual",
+  "creators": "Larry Hama",
+  "key_note": ""
  },
  {
   "key": "galactus the origin",
@@ -2452,7 +2776,11 @@
     "series_as_listed": "Galactus the Origin"
    }
   ],
-  "id": 82
+  "id": 82,
+  "years": "1983",
+  "format": "One-shot",
+  "creators": "Stan Lee / Jack Kirby",
+  "key_note": "Super-Villain Classics: origin of Galactus reprint"
  },
  {
   "key": "generic comic book",
@@ -2480,7 +2808,11 @@
     "series_as_listed": "Generic Comic Book"
    }
   ],
-  "id": 83
+  "id": 83,
+  "years": "1984",
+  "format": "One-shot",
+  "creators": "",
+  "key_note": "Parody one-shot"
  },
  {
   "key": "get along gang",
@@ -2508,7 +2840,11 @@
     "series_as_listed": "Get Along Gang"
    }
   ],
-  "id": 84
+  "id": 84,
+  "years": "1985",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "ghost rider",
@@ -2536,7 +2872,11 @@
     "series_as_listed": "Ghost Rider"
    }
   ],
-  "id": 85
+  "id": 85,
+  "years": "1983",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": "Final issue of the series"
  },
  {
   "key": "green arrow",
@@ -2564,7 +2904,11 @@
     "series_as_listed": "Green Arrow (four issue mini series)"
    }
   ],
-  "id": 86
+  "id": 86,
+  "years": "1983",
+  "format": "Limited series",
+  "creators": "Mike W. Barr & Trevor Von Eeden",
+  "key_note": "First Green Arrow solo series"
  },
  {
   "key": "grim jack",
@@ -2592,7 +2936,11 @@
     "series_as_listed": "Grim Jack"
    }
   ],
-  "id": 87
+  "id": 87,
+  "years": "1984",
+  "format": "Ongoing",
+  "creators": "John Ostrander / Timothy Truman",
+  "key_note": "First solo series for GrimJack"
  },
  {
   "key": "groo the wanderer",
@@ -2630,7 +2978,11 @@
     "series_as_listed": "Groo the Wanderer"
    }
   ],
-  "id": 88
+  "id": 88,
+  "years": "1985\u20131987",
+  "format": "Ongoing",
+  "creators": "Sergio Aragon\u00e9s / Mark Evanier",
+  "key_note": ""
  },
  {
   "key": "groo the wanderer",
@@ -2658,7 +3010,11 @@
     "series_as_listed": "Groo the Wanderer"
    }
   ],
-  "id": 89
+  "id": 89,
+  "years": "1982",
+  "format": "Ongoing",
+  "creators": "Sergio Aragon\u00e9s",
+  "key_note": "First Groo series"
  },
  {
   "key": "hawkeye",
@@ -2686,7 +3042,11 @@
     "series_as_listed": "Hawkeye (four issue limited series)"
    }
   ],
-  "id": 90
+  "id": 90,
+  "years": "1983",
+  "format": "Limited series",
+  "creators": "Mark Gruenwald",
+  "key_note": ""
  },
  {
   "key": "hawkman",
@@ -2714,7 +3074,11 @@
     "series_as_listed": "Hawkman"
    }
   ],
-  "id": 91
+  "id": 91,
+  "years": "1986",
+  "format": "Ongoing",
+  "creators": "Tony Isabella & Richard Howell",
+  "key_note": "Post-Crisis Hawkman relaunch"
  },
  {
   "key": "hawkman, special",
@@ -2742,7 +3106,11 @@
     "series_as_listed": "Hawkman, Special"
    }
   ],
-  "id": 92
+  "id": 92,
+  "years": "1986",
+  "format": "One-shot",
+  "creators": "Tony Isabella & Richard Howell",
+  "key_note": ""
  },
  {
   "key": "heathcliff",
@@ -2780,7 +3148,11 @@
     "series_as_listed": "Heathcliff"
    }
   ],
-  "id": 93
+  "id": 93,
+  "years": "1985",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "hex",
@@ -2808,7 +3180,11 @@
     "series_as_listed": "Hex"
    }
   ],
-  "id": 94
+  "id": 94,
+  "years": "1985\u20131986",
+  "format": "Ongoing",
+  "creators": "Michael Fleisher / Mark Texeira",
+  "key_note": "Jonah Hex in a post-apocalyptic future"
  },
  {
   "key": "iceman",
@@ -2836,7 +3212,11 @@
     "series_as_listed": "Iceman, four issue limited series"
    }
   ],
-  "id": 95
+  "id": 95,
+  "years": "1984\u20131985",
+  "format": "Limited series",
+  "creators": "J.M. DeMatteis",
+  "key_note": ""
  },
  {
   "key": "indiana jones and the temple of doom",
@@ -2864,7 +3244,11 @@
     "series_as_listed": "Indiana Jones and the Temple of Doom (three issue limited series)"
    }
   ],
-  "id": 96
+  "id": 96,
+  "years": "1984",
+  "format": "Limited series",
+  "creators": "",
+  "key_note": "Movie adaptation"
  },
  {
   "key": "infinity inc",
@@ -2892,7 +3276,11 @@
     "series_as_listed": "Infinity Inc"
    }
   ],
-  "id": 97
+  "id": 97,
+  "years": "1984",
+  "format": "Ongoing",
+  "creators": "Roy Thomas & Jerry Ordway",
+  "key_note": ""
  },
  {
   "key": "iron man",
@@ -2929,7 +3317,11 @@
     "series_as_listed": "Iron Man"
    }
   ],
-  "id": 98
+  "id": 98,
+  "years": "1985",
+  "format": "Ongoing",
+  "creators": "Denny O'Neil & Mark Bright",
+  "key_note": "#200 new Iron Man armor"
  },
  {
   "key": "jemm son of saturn",
@@ -2957,7 +3349,11 @@
     "series_as_listed": "Jemm Son of Saturn (twelve part mini series)"
    }
   ],
-  "id": 99
+  "id": 99,
+  "years": "1984",
+  "format": "Limited series",
+  "creators": "Greg Potter / Gene Colan",
+  "key_note": ""
  },
  {
   "key": "john bolton halls of horror",
@@ -2985,7 +3381,11 @@
     "series_as_listed": "John Bolton Halls of Horror"
    }
   ],
-  "id": 100
+  "id": 100,
+  "years": "1985",
+  "format": "Limited series",
+  "creators": "John Bolton",
+  "key_note": ""
  },
  {
   "key": "jon sable freelance",
@@ -3013,7 +3413,11 @@
     "series_as_listed": "Jon Sable Freelance"
    }
   ],
-  "id": 101
+  "id": 101,
+  "years": "1983",
+  "format": "Ongoing",
+  "creators": "Mike Grell",
+  "key_note": ""
  },
  {
   "key": "jonni thunder aka thunderbolt",
@@ -3051,7 +3455,11 @@
     "series_as_listed": "Jonni Thunder aka Thunderbolt (four part mini series)"
    }
   ],
-  "id": 102
+  "id": 102,
+  "years": "1985",
+  "format": "Limited series",
+  "creators": "Roy Thomas & Dick Giordano",
+  "key_note": ""
  },
  {
   "key": "killer",
@@ -3079,7 +3487,11 @@
     "series_as_listed": "Killer"
    }
   ],
-  "id": 103
+  "id": 103,
+  "years": "c. 1985",
+  "format": "One-shot",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "kitty pryde and wolverine",
@@ -3107,7 +3519,11 @@
     "series_as_listed": "Kitty Pride and Wolverine, six issue limited series"
    }
   ],
-  "id": 104
+  "id": 104,
+  "years": "1984\u20131985",
+  "format": "Limited series",
+  "creators": "Chris Claremont & Al Milgrom",
+  "key_note": "Kitty Pryde becomes Shadowcat"
  },
  {
   "key": "kull the conqueror",
@@ -3135,7 +3551,11 @@
     "series_as_listed": "Kull the Conqueror"
    }
   ],
-  "id": 105
+  "id": 105,
+  "years": "c. 1982",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "last days of the justice society",
@@ -3163,7 +3583,11 @@
     "series_as_listed": "Last Days of the Justice Society"
    }
   ],
-  "id": 106
+  "id": 106,
+  "years": "1986",
+  "format": "One-shot",
+  "creators": "Roy Thomas / David Ross",
+  "key_note": "Post-Crisis Justice Society finale"
  },
  {
   "key": "legion of substitute heroes, special",
@@ -3191,7 +3615,11 @@
     "series_as_listed": "Legion of Substitute Heroes, Special"
    }
   ],
-  "id": 107
+  "id": 107,
+  "years": "1985",
+  "format": "One-shot",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "legion of super heroes",
@@ -3238,7 +3666,11 @@
     "series_as_listed": "Legion of Super Heroes"
    }
   ],
-  "id": 108
+  "id": 108,
+  "years": "1983\u20131985",
+  "format": "Ongoing",
+  "creators": "Paul Levitz & Keith Giffen",
+  "key_note": "#300 anniversary issue"
  },
  {
   "key": "legion of super heroes annual",
@@ -3266,7 +3698,11 @@
     "series_as_listed": "Legion of Super Heroes, Annual"
    }
   ],
-  "id": 109
+  "id": 109,
+  "years": "c. 1982",
+  "format": "Annual",
+  "creators": "Paul Levitz & Keith Giffen",
+  "key_note": ""
  },
  {
   "key": "legionnaires 3",
@@ -3294,7 +3730,11 @@
     "series_as_listed": "Legionnaires 3"
    }
   ],
-  "id": 110
+  "id": 110,
+  "years": "1986",
+  "format": "Limited series",
+  "creators": "Paul Levitz & Keith Giffen",
+  "key_note": ""
  },
  {
   "key": "longshot",
@@ -3322,7 +3762,11 @@
     "series_as_listed": "Longshot (six issue limited series)"
    }
   ],
-  "id": 111
+  "id": 111,
+  "years": "1985",
+  "format": "Limited series",
+  "creators": "Ann Nocenti / Arthur Adams",
+  "key_note": "First appearances of Longshot, Mojo and Spiral"
  },
  {
   "key": "machine man",
@@ -3350,7 +3794,11 @@
     "series_as_listed": "Machine Man (four issue limited series)"
    }
   ],
-  "id": 112
+  "id": 112,
+  "years": "1984",
+  "format": "Limited series",
+  "creators": "Tom DeFalco / Herb Trimpe",
+  "key_note": ""
  },
  {
   "key": "madballs",
@@ -3378,7 +3826,11 @@
     "series_as_listed": "Madballs (three issue limited series)"
    }
   ],
-  "id": 113
+  "id": 113,
+  "years": "1986",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "man-bat",
@@ -3406,7 +3858,11 @@
     "series_as_listed": "Man-Bat"
    }
   ],
-  "id": 114
+  "id": 114,
+  "years": "c. 1984",
+  "format": "One-shot",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "manhunter",
@@ -3434,7 +3890,11 @@
     "series_as_listed": "Manhunter"
    }
   ],
-  "id": 115
+  "id": 115,
+  "years": "c. 1984",
+  "format": "One-shot",
+  "creators": "Archie Goodwin & Walt Simonson",
+  "key_note": "Reprints the classic Manhunter saga"
  },
  {
   "key": "mantech robot warriors",
@@ -3462,7 +3922,11 @@
     "series_as_listed": "Mantech Robot Warriers"
    }
   ],
-  "id": 116
+  "id": 116,
+  "years": "1984",
+  "format": "Limited series",
+  "creators": "",
+  "key_note": "Toy tie-in"
  },
  {
   "key": "marvel saga",
@@ -3490,7 +3954,11 @@
     "series_as_listed": "Marvel Saga"
    }
   ],
-  "id": 117
+  "id": 117,
+  "years": "1985",
+  "format": "Ongoing",
+  "creators": "Peter Sanderson",
+  "key_note": "Retells Marvel Universe history"
  },
  {
   "key": "marvel super heroes secret wars",
@@ -3518,7 +3986,11 @@
     "series_as_listed": "Marvel Super Heroes Secret Wars (twelve issue limited series)"
    }
   ],
-  "id": 118
+  "id": 118,
+  "years": "1984\u20131985",
+  "format": "Limited series",
+  "creators": "Jim Shooter / Mike Zeck",
+  "key_note": "#8: Spider-Man's black suit"
  },
  {
   "key": "marvel team up spider-man and the uncanny x-men",
@@ -3546,7 +4018,11 @@
     "series_as_listed": "Marvel Team Up Spider Man and the Uncanny X-Men"
    }
   ],
-  "id": 119
+  "id": 119,
+  "years": "1985",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": "Final issue"
  },
  {
   "key": "marvel two in one",
@@ -3574,7 +4050,11 @@
     "series_as_listed": "Marvel Two in One"
    }
   ],
-  "id": 120
+  "id": 120,
+  "years": "1983",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": "Final issue #100"
  },
  {
   "key": "mask",
@@ -3602,7 +4082,11 @@
     "series_as_listed": "Mask (four part mini series)"
    }
   ],
-  "id": 121
+  "id": 121,
+  "years": "1985",
+  "format": "Limited series",
+  "creators": "Michael Fleisher & Carmine Infantino",
+  "key_note": ""
  },
  {
   "key": "masters of the universe",
@@ -3630,7 +4114,11 @@
     "series_as_listed": "Masters of the Universe (three issue mini series)"
    }
   ],
-  "id": 122
+  "id": 122,
+  "years": "1982",
+  "format": "Limited series",
+  "creators": "Paul Kupperberg & George Tuska",
+  "key_note": "DC Masters of the Universe mini-series"
  },
  {
   "key": "masters of the universe",
@@ -3658,7 +4146,11 @@
     "series_as_listed": "Masters of the Universe"
    }
   ],
-  "id": 123
+  "id": 123,
+  "years": "1986",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": "Star Comics toy tie-in"
  },
  {
   "key": "meet misty",
@@ -3686,7 +4178,11 @@
     "series_as_listed": "Meet Misty (six issue limited series)"
    }
   ],
-  "id": 124
+  "id": 124,
+  "years": "1985",
+  "format": "Limited series",
+  "creators": "Trina Robbins",
+  "key_note": ""
  },
  {
   "key": "moon knight",
@@ -3724,7 +4220,11 @@
     "series_as_listed": "Moon Knight"
    }
   ],
-  "id": 125
+  "id": 125,
+  "years": "1985\u20131986",
+  "format": "Ongoing",
+  "creators": "Alan Zelenetz & Chris Warner",
+  "key_note": "Moon Knight: Fist of Khonshu"
  },
  {
   "key": "moonshadow",
@@ -3752,7 +4252,11 @@
     "series_as_listed": "Moonshadow"
    }
   ],
-  "id": 126
+  "id": 126,
+  "years": "1985",
+  "format": "Limited series",
+  "creators": "J.M. DeMatteis & Jon J Muth",
+  "key_note": ""
  },
  {
   "key": "mother teresa of calcutta",
@@ -3780,7 +4284,11 @@
     "series_as_listed": "Mother Teresa of Calcutta"
    }
   ],
-  "id": 127
+  "id": 127,
+  "years": "1984",
+  "format": "One-shot",
+  "creators": "",
+  "key_note": "Charity one-shot; proceeds to Mother Teresa's mission"
  },
  {
   "key": "mr. monster",
@@ -3808,7 +4316,11 @@
     "series_as_listed": "Mr. Monster"
    }
   ],
-  "id": 128
+  "id": 128,
+  "years": "1984",
+  "format": "Ongoing",
+  "creators": "Michael T. Gilbert",
+  "key_note": ""
  },
  {
   "key": "ms mystic",
@@ -3836,7 +4348,11 @@
     "series_as_listed": "Ms Mystic"
    }
   ],
-  "id": 129
+  "id": 129,
+  "years": "1982",
+  "format": "Ongoing",
+  "creators": "Neal Adams",
+  "key_note": ""
  },
  {
   "key": "muppet babies",
@@ -3864,7 +4380,11 @@
     "series_as_listed": "Muppet Babies"
    }
   ],
-  "id": 130
+  "id": 130,
+  "years": "1985",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "nathaniel dusk private investigator",
@@ -3892,7 +4412,11 @@
     "series_as_listed": "Nathaniel Dusk Private Investigator (four part mini series)"
    }
   ],
-  "id": 131
+  "id": 131,
+  "years": "1984",
+  "format": "Limited series",
+  "creators": "Don McGregor & Gene Colan",
+  "key_note": ""
  },
  {
   "key": "nathaniel dusk private investigator ii",
@@ -3920,7 +4444,11 @@
     "series_as_listed": "Nathaniel Dusk Private Investigator II (four part mini series)"
    }
   ],
-  "id": 132
+  "id": 132,
+  "years": "1985\u20131986",
+  "format": "Limited series",
+  "creators": "Don McGregor & Gene Colan",
+  "key_note": ""
  },
  {
   "key": "new gods",
@@ -3948,7 +4476,11 @@
     "series_as_listed": "New Gods"
    }
   ],
-  "id": 133
+  "id": 133,
+  "years": "c. 1984",
+  "format": "Limited series",
+  "creators": "Jack Kirby",
+  "key_note": "Reprints Kirby's New Gods"
  },
  {
   "key": "next man",
@@ -3976,7 +4508,11 @@
     "series_as_listed": "Next Man"
    }
   ],
-  "id": 134
+  "id": 134,
+  "years": "c. 1985",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "nexus",
@@ -4004,7 +4540,11 @@
     "series_as_listed": "Nexus"
    }
   ],
-  "id": 135
+  "id": 135,
+  "years": "1981",
+  "format": "Ongoing",
+  "creators": "Mike Baron / Steve Rude",
+  "key_note": "First appearance of Nexus"
  },
  {
   "key": "nightcrawler",
@@ -4032,7 +4572,11 @@
     "series_as_listed": "Nightcrawler (four issue limited series)"
    }
   ],
-  "id": 136
+  "id": 136,
+  "years": "1985\u20131986",
+  "format": "Limited series",
+  "creators": "Dave Cockrum",
+  "key_note": ""
  },
  {
   "key": "nightmares",
@@ -4060,7 +4604,11 @@
     "series_as_listed": "Nightmares"
    }
   ],
-  "id": 137
+  "id": 137,
+  "years": "c. 1985",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "obnoxio the clown vs the x-men",
@@ -4088,7 +4636,11 @@
     "series_as_listed": "Obnoxio the Clown vs the X-Men"
    }
   ],
-  "id": 138
+  "id": 138,
+  "years": "1983",
+  "format": "One-shot",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "official crisis on infinite earths index",
@@ -4116,7 +4668,11 @@
     "series_as_listed": "Official Crisis on Infinite Earths Index"
    }
   ],
-  "id": 139
+  "id": 139,
+  "years": "1986",
+  "format": "Limited series",
+  "creators": "",
+  "key_note": "Index to Crisis on Infinite Earths"
  },
  {
   "key": "official handbook of the marvel universe",
@@ -4144,7 +4700,11 @@
     "series_as_listed": "Official Handbook of the Marvel Universe"
    }
   ],
-  "id": 140
+  "id": 140,
+  "years": "1983\u20131984",
+  "format": "Limited series",
+  "creators": "",
+  "key_note": "Marvel character encyclopedia"
  },
  {
   "key": "official marvel index to the fantastic four",
@@ -4172,7 +4732,11 @@
     "series_as_listed": "Official Marvel Index to the Fantastic Four"
    }
   ],
-  "id": 141
+  "id": 141,
+  "years": "1985",
+  "format": "Limited series",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "official teen titans index",
@@ -4200,7 +4764,11 @@
     "series_as_listed": "Official Teen Titans Index (five part series)"
    }
   ],
-  "id": 142
+  "id": 142,
+  "years": "1985",
+  "format": "Limited series",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "peter parker the spectacular spider-man",
@@ -4228,7 +4796,11 @@
     "series_as_listed": "Peter Parker the Spectacular Spider-Man"
    }
   ],
-  "id": 143
+  "id": 143,
+  "years": "1985",
+  "format": "Ongoing",
+  "creators": "Al Milgrom",
+  "key_note": "First appearance of the Spot (#99)"
  },
  {
   "key": "peter porker the spectacular spider-ham",
@@ -4256,7 +4828,11 @@
     "series_as_listed": "Peter Porker the Spectacular Spider-Ham"
    }
   ],
-  "id": 144
+  "id": 144,
+  "years": "1985",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": "First Spider-Ham solo series"
  },
  {
   "key": "phoenix the untold story",
@@ -4284,7 +4860,11 @@
     "series_as_listed": "Phoenix the Untold Story"
    }
   ],
-  "id": 145
+  "id": 145,
+  "years": "1984",
+  "format": "One-shot",
+  "creators": "Chris Claremont & John Byrne",
+  "key_note": "Original intended ending of the Dark Phoenix Saga"
  },
  {
   "key": "planet terry",
@@ -4312,7 +4892,11 @@
     "series_as_listed": "Planet Terry"
    }
   ],
-  "id": 146
+  "id": 146,
+  "years": "1985",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": "Star Comics kids' title"
  },
  {
   "key": "power lords",
@@ -4340,7 +4924,11 @@
     "series_as_listed": "Power Lords (three issue mini series)"
    }
   ],
-  "id": 147
+  "id": 147,
+  "years": "1983",
+  "format": "Limited series",
+  "creators": "",
+  "key_note": "Toy tie-in"
  },
  {
   "key": "power man and iron fist",
@@ -4378,7 +4966,11 @@
     "series_as_listed": "Power Man and Iron Fist"
    }
   ],
-  "id": 148
+  "id": 148,
+  "years": "1981, 1986",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": "#73 features ROM"
  },
  {
   "key": "power pack",
@@ -4416,7 +5008,11 @@
     "series_as_listed": "Power Pack"
    }
   ],
-  "id": 149
+  "id": 149,
+  "years": "1984, 1986",
+  "format": "Ongoing",
+  "creators": "Louise Simonson & June Brigman",
+  "key_note": "First appearance of Power Pack (#1)"
  },
  {
   "key": "prince namor sub-mariner",
@@ -4444,7 +5040,11 @@
     "series_as_listed": "Prince Namor Sub-Mariner (four issue limited series)"
    }
   ],
-  "id": 150
+  "id": 150,
+  "years": "1984",
+  "format": "Limited series",
+  "creators": "J.M. DeMatteis",
+  "key_note": ""
  },
  {
   "key": "punisher",
@@ -4472,7 +5072,11 @@
     "series_as_listed": "Punisher (1985) (four issue limited series)"
    }
   ],
-  "id": 151
+  "id": 151,
+  "years": "1986",
+  "format": "Limited series",
+  "creators": "Steven Grant & Mike Zeck",
+  "key_note": "First Punisher solo series"
  },
  {
   "key": "questprobe featuring the hulk",
@@ -4500,7 +5104,11 @@
     "series_as_listed": "Questprobe featuring the Hulk"
    }
   ],
-  "id": 152
+  "id": 152,
+  "years": "1984",
+  "format": "One-shot",
+  "creators": "Bill Mantlo & Sal Buscema",
+  "key_note": "Video-game tie-in"
  },
  {
   "key": "ragamuffins",
@@ -4528,7 +5136,11 @@
     "series_as_listed": "Ragamuffins"
    }
   ],
-  "id": 153
+  "id": 153,
+  "years": "1985",
+  "format": "One-shot",
+  "creators": "Don McGregor / Gene Colan",
+  "key_note": ""
  },
  {
   "key": "red sonja",
@@ -4575,7 +5187,11 @@
     "series_as_listed": "Red Sonja"
    }
   ],
-  "id": 154
+  "id": 154,
+  "years": "1983\u20131986",
+  "format": "Ongoing",
+  "creators": "Christy Marx / Ernie Col\u00f3n",
+  "key_note": ""
  },
  {
   "key": "red tornado",
@@ -4603,7 +5219,11 @@
     "series_as_listed": "Red Tornado"
    }
   ],
-  "id": 155
+  "id": 155,
+  "years": "1985",
+  "format": "Limited series",
+  "creators": "Kurt Busiek & Carmine Infantino",
+  "key_note": ""
  },
  {
   "key": "robotech defenders",
@@ -4631,7 +5251,11 @@
     "series_as_listed": "Robotech Defenders"
    }
   ],
-  "id": 156
+  "id": 156,
+  "years": "1985",
+  "format": "Limited series",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "rocket raccoon",
@@ -4669,7 +5293,11 @@
     "series_as_listed": "Rocket Raccoon"
    }
   ],
-  "id": 157
+  "id": 157,
+  "years": "1985",
+  "format": "Limited series",
+  "creators": "Bill Mantlo & Mike Mignola",
+  "key_note": "First Rocket Raccoon solo series"
  },
  {
   "key": "rom",
@@ -4697,7 +5325,11 @@
     "series_as_listed": "ROM"
    }
   ],
-  "id": 158
+  "id": 158,
+  "years": "1979\u20131986",
+  "format": "Ongoing",
+  "creators": "Bill Mantlo & Sal Buscema",
+  "key_note": "Complete run; #75 final issue"
  },
  {
   "key": "rom annual",
@@ -4725,7 +5357,11 @@
     "series_as_listed": "ROM, Annual"
    }
   ],
-  "id": 159
+  "id": 159,
+  "years": "1982\u20131985",
+  "format": "Annual",
+  "creators": "Bill Mantlo",
+  "key_note": ""
  },
  {
   "key": "roots of the swamp thing",
@@ -4753,7 +5389,11 @@
     "series_as_listed": "Roots of the Swamp Thing (five part series)"
    }
   ],
-  "id": 160
+  "id": 160,
+  "years": "1986",
+  "format": "Limited series",
+  "creators": "Len Wein / Bernie Wrightson",
+  "key_note": "Reprints Swamp Thing's origin run"
  },
  {
   "key": "royal roy",
@@ -4781,7 +5421,11 @@
     "series_as_listed": "Royal Roy"
    }
   ],
-  "id": 161
+  "id": 161,
+  "years": "1985",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "savage tales",
@@ -4809,7 +5453,11 @@
     "series_as_listed": "Savage Tales"
    }
   ],
-  "id": 162
+  "id": 162,
+  "years": "1985",
+  "format": "Magazine",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "scorpio rose",
@@ -4837,7 +5485,11 @@
     "series_as_listed": "Scorpio Rose"
    }
   ],
-  "id": 163
+  "id": 163,
+  "years": "1983",
+  "format": "Limited series",
+  "creators": "Steve Englehart & Marshall Rogers",
+  "key_note": ""
  },
  {
   "key": "secret origins",
@@ -4865,7 +5517,11 @@
     "series_as_listed": "Secret Origins"
    }
   ],
-  "id": 164
+  "id": 164,
+  "years": "1986",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": "Post-Crisis origin retellings"
  },
  {
   "key": "secret wars 2",
@@ -4903,7 +5559,11 @@
     "series_as_listed": "Secret Wars 2, nine issue limited series"
    }
   ],
-  "id": 165
+  "id": 165,
+  "years": "1985\u20131986",
+  "format": "Limited series",
+  "creators": "Jim Shooter / Al Milgrom",
+  "key_note": ""
  },
  {
   "key": "sectaurs",
@@ -4931,7 +5591,11 @@
     "series_as_listed": "Sectaurs"
    }
   ],
-  "id": 166
+  "id": 166,
+  "years": "1985",
+  "format": "Limited series",
+  "creators": "Bill Mantlo / Mark Texeira",
+  "key_note": "Toy tie-in"
  },
  {
   "key": "sgt rock",
@@ -4959,7 +5623,11 @@
     "series_as_listed": "Sgt Rock"
    }
   ],
-  "id": 167
+  "id": 167,
+  "years": "1985",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": "Anniversary issue"
  },
  {
   "key": "shadow of the batman",
@@ -4987,7 +5655,11 @@
     "series_as_listed": "Shadow of the Batman"
    }
   ],
-  "id": 168
+  "id": 168,
+  "years": "1985",
+  "format": "Limited series",
+  "creators": "Steve Englehart & Marshall Rogers (reprints)",
+  "key_note": ""
  },
  {
   "key": "shadow war of hawkman",
@@ -5015,7 +5687,11 @@
     "series_as_listed": "Shadow War of Hawkman, four part mini series"
    }
   ],
-  "id": 169
+  "id": 169,
+  "years": "1985",
+  "format": "Limited series",
+  "creators": "Tony Isabella & Richard Howell",
+  "key_note": ""
  },
  {
   "key": "shatter, special",
@@ -5043,7 +5719,11 @@
     "series_as_listed": "Shatter, Special"
    }
   ],
-  "id": 170
+  "id": 170,
+  "years": "1985",
+  "format": "One-shot",
+  "creators": "Mike Saenz",
+  "key_note": "Early computer-generated comic art"
  },
  {
   "key": "sheena",
@@ -5071,7 +5751,11 @@
     "series_as_listed": "Sheena (two issue limited series)"
    }
   ],
-  "id": 171
+  "id": 171,
+  "years": "1984",
+  "format": "Limited series",
+  "creators": "",
+  "key_note": "Movie adaptation"
  },
  {
   "key": "sheena queen of the jungle",
@@ -5099,7 +5783,11 @@
     "series_as_listed": "Sheena Queen of the Jungle"
    }
   ],
-  "id": 172
+  "id": 172,
+  "years": "c. 1985",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "smurfs",
@@ -5127,7 +5815,11 @@
     "series_as_listed": "Smurfs"
    }
   ],
-  "id": 173
+  "id": 173,
+  "years": "1982\u20131983",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "somerset holmes",
@@ -5155,7 +5847,11 @@
     "series_as_listed": "Somerset Holmes"
    }
   ],
-  "id": 174
+  "id": 174,
+  "years": "1983\u20131984",
+  "format": "Limited series",
+  "creators": "Bruce Jones & Brent Anderson",
+  "key_note": ""
  },
  {
   "key": "son of ambush bug",
@@ -5183,7 +5879,11 @@
     "series_as_listed": "Son of Ambush Bug"
    }
   ],
-  "id": 175
+  "id": 175,
+  "years": "1986",
+  "format": "Limited series",
+  "creators": "Keith Giffen",
+  "key_note": ""
  },
  {
   "key": "spanner's galaxy",
@@ -5221,7 +5921,11 @@
     "series_as_listed": "Spanner's Galaxy (six part mini series)"
    }
   ],
-  "id": 176
+  "id": 176,
+  "years": "1984",
+  "format": "Limited series",
+  "creators": "Mike W. Barr & Jos\u00e9 Luis Garc\u00eda-L\u00f3pez",
+  "key_note": ""
  },
  {
   "key": "spider-man and daredevil, special",
@@ -5249,7 +5953,11 @@
     "series_as_listed": "Spider-Man and Daredevil, Special"
    }
   ],
-  "id": 177
+  "id": 177,
+  "years": "1984",
+  "format": "One-shot",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "spitfire and the troubleshooters",
@@ -5277,7 +5985,11 @@
     "series_as_listed": "Spitfire and the Troubleshooters"
    }
   ],
-  "id": 178
+  "id": 178,
+  "years": "1986",
+  "format": "Ongoing",
+  "creators": "Eliot R. Brown / Herb Trimpe",
+  "key_note": "Marvel New Universe title"
  },
  {
   "key": "squadron supreme",
@@ -5305,7 +6017,11 @@
     "series_as_listed": "Squadron Supreme (limited series)"
    }
   ],
-  "id": 179
+  "id": 179,
+  "years": "1985",
+  "format": "Limited series",
+  "creators": "Mark Gruenwald & Paul Ryan",
+  "key_note": ""
  },
  {
   "key": "star brand",
@@ -5333,7 +6049,11 @@
     "series_as_listed": "Star Brand"
    }
   ],
-  "id": 180
+  "id": 180,
+  "years": "1986",
+  "format": "Ongoing",
+  "creators": "Jim Shooter & John Romita Jr.",
+  "key_note": "New Universe launch"
  },
  {
   "key": "star masters",
@@ -5361,7 +6081,11 @@
     "series_as_listed": "Star Masters"
    }
   ],
-  "id": 181
+  "id": 181,
+  "years": "c. 1982",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "star trek iii",
@@ -5389,7 +6113,11 @@
     "series_as_listed": "Star Trek III"
    }
   ],
-  "id": 182
+  "id": 182,
+  "years": "1984",
+  "format": "One-shot",
+  "creators": "",
+  "key_note": "Movie adaptation"
  },
  {
   "key": "star trek, annual",
@@ -5417,7 +6145,11 @@
     "series_as_listed": "Star Trek, Annual"
    }
   ],
-  "id": 183
+  "id": 183,
+  "years": "1985",
+  "format": "Annual",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "star wars",
@@ -5445,7 +6177,11 @@
     "series_as_listed": "Star Wars"
    }
   ],
-  "id": 184
+  "id": 184,
+  "years": "1985",
+  "format": "Ongoing",
+  "creators": "Jo Duffy / Cynthia Martin",
+  "key_note": "Final issue of the series"
  },
  {
   "key": "star wars droids",
@@ -5473,7 +6209,11 @@
     "series_as_listed": "Star Wars Droids"
    }
   ],
-  "id": 185
+  "id": 185,
+  "years": "1986",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "starriors",
@@ -5501,7 +6241,11 @@
     "series_as_listed": "Starriors, four issue limited series"
    }
   ],
-  "id": 186
+  "id": 186,
+  "years": "1984\u20131985",
+  "format": "Limited series",
+  "creators": "Louise Simonson",
+  "key_note": ""
  },
  {
   "key": "starstruck",
@@ -5529,7 +6273,11 @@
     "series_as_listed": "Starstruck"
    }
   ],
-  "id": 187
+  "id": 187,
+  "years": "1985",
+  "format": "Ongoing",
+  "creators": "Elaine Lee & Michael Wm. Kaluta",
+  "key_note": ""
  },
  {
   "key": "starstruck",
@@ -5557,7 +6305,11 @@
     "series_as_listed": "Starstruck"
    }
   ],
-  "id": 188
+  "id": 188,
+  "years": "1984",
+  "format": "Graphic novel",
+  "creators": "Elaine Lee & Michael Wm. Kaluta",
+  "key_note": "Marvel Graphic Novel #13"
  },
  {
   "key": "storm and illyana magik",
@@ -5585,7 +6337,11 @@
     "series_as_listed": "Storm and Illyana Magik (four issue limited series)"
    }
   ],
-  "id": 189
+  "id": 189,
+  "years": "1983\u20131984",
+  "format": "Limited series",
+  "creators": "Chris Claremont / John Buscema",
+  "key_note": "Illyana's origin as Magik"
  },
  {
   "key": "strawberry shortcake",
@@ -5613,7 +6369,11 @@
     "series_as_listed": "Strawberry Shortcake"
    }
   ],
-  "id": 190
+  "id": 190,
+  "years": "1985",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "super powers",
@@ -5650,7 +6410,11 @@
     "series_as_listed": "Super Powers"
    }
   ],
-  "id": 191
+  "id": 191,
+  "years": "1985\u20131986",
+  "format": "Limited series",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "superboy",
@@ -5678,7 +6442,11 @@
     "series_as_listed": "Superboy"
    }
   ],
-  "id": 192
+  "id": 192,
+  "years": "c. 1980",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "supergirl movie special",
@@ -5706,7 +6474,11 @@
     "series_as_listed": "Supergirl Movie Special"
    }
   ],
-  "id": 193
+  "id": 193,
+  "years": "1985",
+  "format": "One-shot",
+  "creators": "",
+  "key_note": "Movie tie-in special"
  },
  {
   "key": "superman",
@@ -5734,7 +6506,11 @@
     "series_as_listed": "Superman"
    }
   ],
-  "id": 194
+  "id": 194,
+  "years": "1984",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": "Anniversary issue with many guest creators"
  },
  {
   "key": "superman and supergirl",
@@ -5762,7 +6538,11 @@
     "series_as_listed": "Superman and Supergirl"
    }
   ],
-  "id": 195
+  "id": 195,
+  "years": "1985",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": "DC Comics Presents team-up"
  },
  {
   "key": "superman special",
@@ -5790,7 +6570,11 @@
     "series_as_listed": "Superman Special"
    }
   ],
-  "id": 196
+  "id": 196,
+  "years": "1985",
+  "format": "One-shot",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "superman the secret years",
@@ -5818,7 +6602,11 @@
     "series_as_listed": "Superman the Secret Years (four part mini series)"
    }
   ],
-  "id": 197
+  "id": 197,
+  "years": "1985",
+  "format": "Limited series",
+  "creators": "Bob Rozakis & Curt Swan",
+  "key_note": ""
  },
  {
   "key": "superman, annual",
@@ -5846,7 +6634,11 @@
     "series_as_listed": "Superman, Annual"
    }
   ],
-  "id": 198
+  "id": 198,
+  "years": "1985",
+  "format": "Annual",
+  "creators": "Alan Moore & Dave Gibbons",
+  "key_note": "'For the Man Who Has Everything'"
  },
  {
   "key": "swamp thing annual",
@@ -5874,7 +6666,11 @@
     "series_as_listed": "Swamp Thing Annual"
    }
   ],
-  "id": 199
+  "id": 199,
+  "years": "1985",
+  "format": "Annual",
+  "creators": "Alan Moore, Stephen Bissette & John Totleben",
+  "key_note": ""
  },
  {
   "key": "sword of the atom",
@@ -5902,7 +6698,11 @@
     "series_as_listed": "Sword of the Atom (four part mini series)"
    }
   ],
-  "id": 200
+  "id": 200,
+  "years": "1983",
+  "format": "Limited series",
+  "creators": "Jan Strnad & Gil Kane",
+  "key_note": ""
  },
  {
   "key": "sword of the atom, special",
@@ -5930,7 +6730,11 @@
     "series_as_listed": "Sword of the Atom, Special"
    }
   ],
-  "id": 201
+  "id": 201,
+  "years": "1985",
+  "format": "One-shot",
+  "creators": "Jan Strnad / Gil Kane",
+  "key_note": ""
  },
  {
   "key": "swords of the swashbucklers",
@@ -5968,7 +6772,11 @@
     "series_as_listed": "Swords of the Swashbucklers"
    }
   ],
-  "id": 202
+  "id": 202,
+  "years": "1985\u20131986",
+  "format": "Ongoing",
+  "creators": "Bill Mantlo / Jackson Guice",
+  "key_note": ""
  },
  {
   "key": "swords of the swashbucklers",
@@ -5996,7 +6804,11 @@
     "series_as_listed": "Swords of the Swashbucklers"
    }
   ],
-  "id": 203
+  "id": 203,
+  "years": "1985",
+  "format": "Graphic novel",
+  "creators": "Bill Mantlo & Butch Guice",
+  "key_note": "Marvel Graphic Novel #14"
  },
  {
   "key": "tales of the beanworld",
@@ -6024,7 +6836,11 @@
     "series_as_listed": "Tales of the Beanworld"
    }
   ],
-  "id": 204
+  "id": 204,
+  "years": "1985",
+  "format": "Ongoing",
+  "creators": "Larry Marder",
+  "key_note": ""
  },
  {
   "key": "tales of the green lantern corps annual",
@@ -6052,7 +6868,11 @@
     "series_as_listed": "Tales of the Green Lantern Corps Annual"
    }
   ],
-  "id": 205
+  "id": 205,
+  "years": "1985",
+  "format": "Annual",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "tales of the legion of super heroes",
@@ -6080,7 +6900,11 @@
     "series_as_listed": "Tales of the Legion of Super Heroes"
    }
   ],
-  "id": 206
+  "id": 206,
+  "years": "1985",
+  "format": "Ongoing",
+  "creators": "Paul Levitz",
+  "key_note": ""
  },
  {
   "key": "tales of the new teen titans",
@@ -6108,7 +6932,11 @@
     "series_as_listed": "Tales of the New Teen Titans (1982 mini series)"
    }
   ],
-  "id": 207
+  "id": 207,
+  "years": "1982",
+  "format": "Limited series",
+  "creators": "Marv Wolfman / George P\u00e9rez",
+  "key_note": "Teen Titans origin stories"
  },
  {
   "key": "tales of the teen titans",
@@ -6136,7 +6964,11 @@
     "series_as_listed": "Tales of the Teen Titans"
    }
   ],
-  "id": 208
+  "id": 208,
+  "years": "1985\u20131986",
+  "format": "Ongoing",
+  "creators": "Marv Wolfman / Chuck Patton",
+  "key_note": ""
  },
  {
   "key": "teen titans spotlight on starfire",
@@ -6164,7 +6996,11 @@
     "series_as_listed": "Teen Titans Spotlight on Starfire"
    }
   ],
-  "id": 209
+  "id": 209,
+  "years": "1986",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "a-team",
@@ -6192,7 +7028,11 @@
     "series_as_listed": "The A-Team"
    }
   ],
-  "id": 210
+  "id": 210,
+  "years": "1984",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "aladdin effect",
@@ -6220,7 +7060,11 @@
     "series_as_listed": "The Aladdin Effect"
    }
   ],
-  "id": 211
+  "id": 211,
+  "years": "1985",
+  "format": "Graphic novel",
+  "creators": "Bill Mantlo & Greg LaRocque",
+  "key_note": "Marvel Graphic Novel #16"
  },
  {
   "key": "alien legion",
@@ -6248,7 +7092,11 @@
     "series_as_listed": "The Alien Legion"
    }
   ],
-  "id": 212
+  "id": 212,
+  "years": "1984",
+  "format": "Ongoing",
+  "creators": "Carl Potts & Frank Cirocco",
+  "key_note": ""
  },
  {
   "key": "amazing spider-man",
@@ -6276,7 +7124,11 @@
     "series_as_listed": "The Amazing Spider Man"
    }
   ],
-  "id": 213
+  "id": 213,
+  "years": "1986",
+  "format": "Ongoing",
+  "creators": "Tom DeFalco / Ron Frenz",
+  "key_note": ""
  },
  {
   "key": "amazing spider-man (official marvel index)",
@@ -6314,7 +7166,11 @@
     "series_as_listed": "The Amazing Spider Man (Official Marvel Index to)"
    }
   ],
-  "id": 214
+  "id": 214,
+  "years": "1985",
+  "format": "Limited series",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "spider-man annual",
@@ -6362,7 +7218,11 @@
     "series_as_listed": "The Amazing Spider Man Annual"
    }
   ],
-  "id": 215
+  "id": 215,
+  "years": "1969, 1977, 1984",
+  "format": "Annual",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "avengers",
@@ -6399,7 +7259,11 @@
     "series_as_listed": "The Avengers"
    }
   ],
-  "id": 216
+  "id": 216,
+  "years": "1985\u20131986",
+  "format": "Ongoing",
+  "creators": "Roger Stern & John Buscema",
+  "key_note": ""
  },
  {
   "key": "black dragon",
@@ -6427,7 +7291,11 @@
     "series_as_listed": "The Black Dragon"
    }
   ],
-  "id": 217
+  "id": 217,
+  "years": "1985",
+  "format": "Limited series",
+  "creators": "Chris Claremont & John Bolton",
+  "key_note": ""
  },
  {
   "key": "eternals",
@@ -6455,7 +7323,11 @@
     "series_as_listed": "The Eternals (twelve issue limited series)"
    }
   ],
-  "id": 218
+  "id": 218,
+  "years": "1985",
+  "format": "Limited series",
+  "creators": "Peter B. Gillis & Sal Buscema",
+  "key_note": ""
  },
  {
   "key": "falcon",
@@ -6483,7 +7355,11 @@
     "series_as_listed": "The Falcon (four issue limited series)"
    }
   ],
-  "id": 219
+  "id": 219,
+  "years": "1983\u20131984",
+  "format": "Limited series",
+  "creators": "Christopher Priest / Paul Smith",
+  "key_note": "Falcon's first solo series"
  },
  {
   "key": "fly",
@@ -6511,7 +7387,11 @@
     "series_as_listed": "The Fly"
    }
   ],
-  "id": 220
+  "id": 220,
+  "years": "1983",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": "Red Circle revival"
  },
  {
   "key": "further adventures of indiana jones",
@@ -6539,7 +7419,11 @@
     "series_as_listed": "The Further Adventures of Indiana Jones"
    }
   ],
-  "id": 221
+  "id": 221,
+  "years": "1983",
+  "format": "Ongoing",
+  "creators": "John Byrne",
+  "key_note": ""
  },
  {
   "key": "futurians",
@@ -6567,7 +7451,11 @@
     "series_as_listed": "The Futurians"
    }
   ],
-  "id": 222
+  "id": 222,
+  "years": "c. 1986",
+  "format": "Ongoing",
+  "creators": "Dave Cockrum",
+  "key_note": ""
  },
  {
   "key": "gargoyle",
@@ -6605,7 +7493,11 @@
     "series_as_listed": "The Gargolye"
    }
   ],
-  "id": 223
+  "id": 223,
+  "years": "1985",
+  "format": "Limited series",
+  "creators": "J.M. DeMatteis & Mark Badger",
+  "key_note": ""
  },
  {
   "key": "hunger dogs",
@@ -6633,7 +7525,11 @@
     "series_as_listed": "The Hunger Dogs"
    }
   ],
-  "id": 224
+  "id": 224,
+  "years": "1985",
+  "format": "Graphic novel",
+  "creators": "Jack Kirby",
+  "key_note": "Marvel Graphic Novel #4; Kirby's New Gods finale"
  },
  {
   "key": "immortal doctor fate",
@@ -6661,7 +7557,11 @@
     "series_as_listed": "The Immortal Doctor Fate"
    }
   ],
-  "id": 225
+  "id": 225,
+  "years": "1985",
+  "format": "Limited series",
+  "creators": "Martin Pasko / Keith Giffen",
+  "key_note": ""
  },
  {
   "key": "incredible hulk",
@@ -6689,7 +7589,11 @@
     "series_as_listed": "The Incredible Hulk"
    }
   ],
-  "id": 226
+  "id": 226,
+  "years": "1985",
+  "format": "Ongoing",
+  "creators": "Bill Mantlo / Mike Mignola",
+  "key_note": ""
  },
  {
   "key": "incredible hulk and wolverine",
@@ -6717,7 +7621,11 @@
     "series_as_listed": "The Incredible Hulk and Wolverine"
    }
   ],
-  "id": 227
+  "id": 227,
+  "years": "1986",
+  "format": "One-shot",
+  "creators": "",
+  "key_note": "Reprints Incredible Hulk #181 (first Wolverine)"
  },
  {
   "key": "jack of hearts",
@@ -6745,7 +7653,11 @@
     "series_as_listed": "The Jack of Hearts (four issue limited series)"
    }
   ],
-  "id": 228
+  "id": 228,
+  "years": "1984",
+  "format": "Limited series",
+  "creators": "Bill Mantlo & George Freeman",
+  "key_note": ""
  },
  {
   "key": "last starfighter",
@@ -6773,7 +7685,11 @@
     "series_as_listed": "The Last Starfighter (three issue limited series)"
    }
   ],
-  "id": 229
+  "id": 229,
+  "years": "1984",
+  "format": "Limited series",
+  "creators": "",
+  "key_note": "Movie adaptation"
  },
  {
   "key": "legend of wonder woman",
@@ -6801,7 +7717,11 @@
     "series_as_listed": "The Legend of Wonder Woman (four part mini series)"
    }
   ],
-  "id": 230
+  "id": 230,
+  "years": "1986",
+  "format": "Limited series",
+  "creators": "Kurt Busiek & Trina Robbins",
+  "key_note": ""
  },
  {
   "key": "life of captain marvel",
@@ -6829,7 +7749,11 @@
     "series_as_listed": "The Life of Captain Marvel"
    }
   ],
-  "id": 231
+  "id": 231,
+  "years": "1985",
+  "format": "Limited series",
+  "creators": "",
+  "key_note": "Reprint series"
  },
  {
   "key": "losers special",
@@ -6857,7 +7781,11 @@
     "series_as_listed": "The Losers Special"
    }
   ],
-  "id": 232
+  "id": 232,
+  "years": "1985",
+  "format": "One-shot",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "man of steel",
@@ -6885,7 +7813,11 @@
     "series_as_listed": "The Man of Steel (six part mini series)"
    }
   ],
-  "id": 233
+  "id": 233,
+  "years": "1986",
+  "format": "Limited series",
+  "creators": "John Byrne",
+  "key_note": "Post-Crisis Superman origin"
  },
  {
   "key": "masked man",
@@ -6933,7 +7865,11 @@
     "series_as_listed": "The Masked Man"
    }
   ],
-  "id": 234
+  "id": 234,
+  "years": "1984\u20131985",
+  "format": "Ongoing",
+  "creators": "B.C. Boyer",
+  "key_note": ""
  },
  {
   "key": "micronauts",
@@ -6961,7 +7897,11 @@
     "series_as_listed": "The Micronauts"
    }
   ],
-  "id": 235
+  "id": 235,
+  "years": "1980",
+  "format": "Ongoing",
+  "creators": "Bill Mantlo & Michael Golden",
+  "key_note": ""
  },
  {
   "key": "mighty avengers",
@@ -6989,7 +7929,11 @@
     "series_as_listed": "The Mighty Avengers"
    }
   ],
-  "id": 236
+  "id": 236,
+  "years": "1984",
+  "format": "Ongoing",
+  "creators": "Roger Stern & Sal Buscema",
+  "key_note": "Avengers #250"
  },
  {
   "key": "mighty thor",
@@ -7017,7 +7961,11 @@
     "series_as_listed": "The Mighty Thor"
    }
   ],
-  "id": 237
+  "id": 237,
+  "years": "1986",
+  "format": "Ongoing",
+  "creators": "Walt Simonson",
+  "key_note": "Simonson's landmark Thor run"
  },
  {
   "key": "muppets take manhattan",
@@ -7045,7 +7993,11 @@
     "series_as_listed": "The Muppets Take Manhatten (three issue limited series)"
    }
   ],
-  "id": 238
+  "id": 238,
+  "years": "1984",
+  "format": "Limited series",
+  "creators": "",
+  "key_note": "Movie adaptation"
  },
  {
   "key": "new defenders",
@@ -7073,7 +8025,11 @@
     "series_as_listed": "The New Defenders"
    }
   ],
-  "id": 239
+  "id": 239,
+  "years": "1986",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": "Final issue"
  },
  {
   "key": "new mutants",
@@ -7129,7 +8085,11 @@
     "series_as_listed": "The New Mutants"
    }
   ],
-  "id": 240
+  "id": 240,
+  "years": "1982\u20131986",
+  "format": "Ongoing",
+  "creators": "Chris Claremont, Bob McLeod & Bill Sienkiewicz",
+  "key_note": "First Warlock (#18), first Legion (#21)"
  },
  {
   "key": "new mutants annual",
@@ -7167,7 +8127,11 @@
     "series_as_listed": "The New Mutants-Annual"
    }
   ],
-  "id": 241
+  "id": 241,
+  "years": "1984\u20131985",
+  "format": "Annual",
+  "creators": "Chris Claremont & Bill Sienkiewicz",
+  "key_note": ""
  },
  {
   "key": "new mutants-special edition",
@@ -7195,7 +8159,11 @@
     "series_as_listed": "The New Mutants-Special Edition"
    }
   ],
-  "id": 242
+  "id": 242,
+  "years": "1985",
+  "format": "One-shot",
+  "creators": "Chris Claremont & Arthur Adams",
+  "key_note": "Asgardian Wars crossover"
  },
  {
   "key": "new teen titans",
@@ -7242,7 +8210,11 @@
     "series_as_listed": "The New Teen Titans"
    }
   ],
-  "id": 243
+  "id": 243,
+  "years": "1980\u20131985",
+  "format": "Ongoing",
+  "creators": "Marv Wolfman / George P\u00e9rez",
+  "key_note": "#2: first appearance of Deathstroke"
  },
  {
   "key": "new teen titans annual",
@@ -7280,7 +8252,11 @@
     "series_as_listed": "The New Teen Titans, Annual"
    }
   ],
-  "id": 244
+  "id": 244,
+  "years": "1982\u20131984",
+  "format": "Annual",
+  "creators": "Marv Wolfman / George P\u00e9rez",
+  "key_note": ""
  },
  {
   "key": "new teen titans, drug awareness",
@@ -7308,7 +8284,11 @@
     "series_as_listed": "The New Teen Titans, Drug Awareness"
    }
   ],
-  "id": 245
+  "id": 245,
+  "years": "c. 1983",
+  "format": "One-shot",
+  "creators": "",
+  "key_note": "Drug-awareness giveaway"
  },
  {
   "key": "new teen titans, keebler drug awareness",
@@ -7336,7 +8316,11 @@
     "series_as_listed": "The New Teen Titans, Keebler Drug Awareness"
    }
   ],
-  "id": 246
+  "id": 246,
+  "years": "1983",
+  "format": "One-shot",
+  "creators": "",
+  "key_note": "Keebler drug-awareness giveaway"
  },
  {
   "key": "omega men",
@@ -7374,7 +8358,11 @@
     "series_as_listed": "The Omega Men"
    }
   ],
-  "id": 247
+  "id": 247,
+  "years": "1983\u20131986",
+  "format": "Ongoing",
+  "creators": "Roger Slifer & Keith Giffen",
+  "key_note": "#3 first appearance of Lobo"
  },
  {
   "key": "omega men, annual",
@@ -7402,7 +8390,11 @@
     "series_as_listed": "The Omega Men, Annual"
    }
   ],
-  "id": 248
+  "id": 248,
+  "years": "1984\u20131985",
+  "format": "Annual",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "one",
@@ -7430,7 +8422,11 @@
     "series_as_listed": "The One (six issue limited series)"
    }
   ],
-  "id": 249
+  "id": 249,
+  "years": "1985",
+  "format": "Limited series",
+  "creators": "Rick Veitch",
+  "key_note": ""
  },
  {
   "key": "original e-man",
@@ -7458,7 +8454,11 @@
     "series_as_listed": "The Original E-Man"
    }
   ],
-  "id": 250
+  "id": 250,
+  "years": "1983",
+  "format": "Ongoing",
+  "creators": "Nicola Cuti / Joe Staton",
+  "key_note": ""
  },
  {
   "key": "original shield",
@@ -7486,7 +8486,11 @@
     "series_as_listed": "The Origial Shield"
    }
   ],
-  "id": 251
+  "id": 251,
+  "years": "c. 1984",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "outsiders",
@@ -7523,7 +8527,11 @@
     "series_as_listed": "The Outsiders"
    }
   ],
-  "id": 252
+  "id": 252,
+  "years": "1985\u20131986",
+  "format": "Ongoing",
+  "creators": "Mike W. Barr & Jim Aparo",
+  "key_note": ""
  },
  {
   "key": "raven banner",
@@ -7551,7 +8559,11 @@
     "series_as_listed": "The Raven Banner"
    }
   ],
-  "id": 253
+  "id": 253,
+  "years": "1985",
+  "format": "Graphic novel",
+  "creators": "Alan Zelenetz & Charles Vess",
+  "key_note": "Marvel Graphic Novel #15"
  },
  {
   "key": "rawhide kid",
@@ -7579,7 +8591,11 @@
     "series_as_listed": "The Rawhide Kid (four issue limited series)"
    }
   ],
-  "id": 254
+  "id": 254,
+  "years": "1985",
+  "format": "Limited series",
+  "creators": "Bill Mantlo & John Severin",
+  "key_note": ""
  },
  {
   "key": "secret life of top dog",
@@ -7607,7 +8623,11 @@
     "series_as_listed": "The Secret Life of Top Dog"
    }
   ],
-  "id": 255
+  "id": 255,
+  "years": "1985",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "shadow",
@@ -7635,7 +8655,11 @@
     "series_as_listed": "The Shadow"
    }
   ],
-  "id": 256
+  "id": 256,
+  "years": "1986",
+  "format": "Ongoing",
+  "creators": "Andrew Helfer / Bill Sienkiewicz",
+  "key_note": ""
  },
  {
   "key": "sisterhood of steel",
@@ -7673,7 +8697,11 @@
     "series_as_listed": "Sisterhood of Steel"
    }
   ],
-  "id": 257
+  "id": 257,
+  "years": "1984\u20131985",
+  "format": "Ongoing",
+  "creators": "Christy Marx & Mike Vosburg",
+  "key_note": ""
  },
  {
   "key": "sword of solomon kane",
@@ -7701,7 +8729,11 @@
     "series_as_listed": "The Sword of Soloman Kane (six issue limited series)"
    }
   ],
-  "id": 258
+  "id": 258,
+  "years": "1985",
+  "format": "Limited series",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "thing",
@@ -7739,7 +8771,11 @@
     "series_as_listed": "The Thing"
    }
   ],
-  "id": 259
+  "id": 259,
+  "years": "1983\u20131985",
+  "format": "Ongoing",
+  "creators": "John Byrne & Ron Wilson",
+  "key_note": ""
  },
  {
   "key": "transformers",
@@ -7767,7 +8803,11 @@
     "series_as_listed": "The Transformers (four issue limited series)"
    }
   ],
-  "id": 260
+  "id": 260,
+  "years": "1984",
+  "format": "Ongoing",
+  "creators": "Bob Budiansky & Herb Trimpe",
+  "key_note": "First Transformers comic"
  },
  {
   "key": "uncanny x-men",
@@ -7823,7 +8863,11 @@
     "series_as_listed": "The Uncanny X-Men"
    }
   ],
-  "id": 261
+  "id": 261,
+  "years": "1982\u20131986",
+  "format": "Ongoing",
+  "creators": "Chris Claremont / Paul Smith, John Romita Jr.",
+  "key_note": "#168 first Madelyne Pryor; #201 first Nathan Summers"
  },
  {
   "key": "uncanny x-men and the new teen titans",
@@ -7851,7 +8895,11 @@
     "series_as_listed": "The Uncanny X-Men and the New Teen Titans"
    }
   ],
-  "id": 262
+  "id": 262,
+  "years": "1982",
+  "format": "One-shot",
+  "creators": "Chris Claremont / Walt Simonson",
+  "key_note": "Marvel/DC crossover"
  },
  {
   "key": "uncanny x-men, annual",
@@ -7879,7 +8927,11 @@
     "series_as_listed": "The Uncanny X-Men, Annual"
    }
   ],
-  "id": 263
+  "id": 263,
+  "years": "1983\u20131984",
+  "format": "Annual",
+  "creators": "Chris Claremont",
+  "key_note": ""
  },
  {
   "key": "unknown soldier",
@@ -7907,7 +8959,11 @@
     "series_as_listed": "The Unknown Soldier"
    }
   ],
-  "id": 264
+  "id": 264,
+  "years": "1982",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": "Final issue"
  },
  {
   "key": "west coast avengers",
@@ -7945,7 +9001,11 @@
     "series_as_listed": "The West Coast Avengers"
    }
   ],
-  "id": 265
+  "id": 265,
+  "years": "1984\u20131986",
+  "format": "Ongoing",
+  "creators": "Steve Englehart & Al Milgrom",
+  "key_note": "Includes 1984 limited series and 1985 ongoing"
  },
  {
   "key": "west coast avengers, annual",
@@ -7973,7 +9033,11 @@
     "series_as_listed": "The West Coast Avengers, Annual"
    }
   ],
-  "id": 266
+  "id": 266,
+  "years": "1986",
+  "format": "Annual",
+  "creators": "Steve Englehart & Al Milgrom",
+  "key_note": ""
  },
  {
   "key": "thriller",
@@ -8001,7 +9065,11 @@
     "series_as_listed": "Thriller"
    }
   ],
-  "id": 267
+  "id": 267,
+  "years": "1983\u20131984",
+  "format": "Ongoing",
+  "creators": "Robert Loren Fleming / Trevor Von Eeden",
+  "key_note": ""
  },
  {
   "key": "thundercats",
@@ -8029,7 +9097,11 @@
     "series_as_listed": "Thundercats"
    }
   ],
-  "id": 268
+  "id": 268,
+  "years": "1985",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": "Star Comics cartoon tie-in"
  },
  {
   "key": "time spirits",
@@ -8057,7 +9129,11 @@
     "series_as_listed": "Time Spirits"
    }
   ],
-  "id": 269
+  "id": 269,
+  "years": "c. 1984",
+  "format": "Limited series",
+  "creators": "Tom Yeates",
+  "key_note": ""
  },
  {
   "key": "v",
@@ -8095,7 +9171,11 @@
     "series_as_listed": "V"
    }
   ],
-  "id": 270
+  "id": 270,
+  "years": "1985\u20131986",
+  "format": "Ongoing",
+  "creators": "Cary Bates & Carmine Infantino",
+  "key_note": "Based on the TV series V"
  },
  {
   "key": "vanity",
@@ -8123,7 +9203,11 @@
     "series_as_listed": "Vanity"
    }
   ],
-  "id": 271
+  "id": 271,
+  "years": "c. 1984",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "vigilante",
@@ -8161,7 +9245,11 @@
     "series_as_listed": "Vigilante"
    }
   ],
-  "id": 272
+  "id": 272,
+  "years": "1983\u20131986",
+  "format": "Ongoing",
+  "creators": "Marv Wolfman & Keith Pollard",
+  "key_note": ""
  },
  {
   "key": "vigilante, annual",
@@ -8189,7 +9277,11 @@
     "series_as_listed": "Vigilante, Annual"
    }
   ],
-  "id": 273
+  "id": 273,
+  "years": "1985",
+  "format": "Annual",
+  "creators": "Marv Wolfman",
+  "key_note": ""
  },
  {
   "key": "vision and the scarlet witch",
@@ -8217,7 +9309,11 @@
     "series_as_listed": "Vision and the Scarlet Witch (twelve issue limited series)"
    }
   ],
-  "id": 274
+  "id": 274,
+  "years": "1985",
+  "format": "Limited series",
+  "creators": "Steve Englehart / Richard Howell",
+  "key_note": ""
  },
  {
   "key": "void indigo",
@@ -8245,7 +9341,11 @@
     "series_as_listed": "Void Indigo"
    }
   ],
-  "id": 275
+  "id": 275,
+  "years": "1984\u20131985",
+  "format": "Limited series",
+  "creators": "Steve Gerber & Val Mayerik",
+  "key_note": ""
  },
  {
   "key": "wally the wizard",
@@ -8273,7 +9373,11 @@
     "series_as_listed": "Wally the Wizard"
    }
   ],
-  "id": 276
+  "id": 276,
+  "years": "1985",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "warlord",
@@ -8301,7 +9405,11 @@
     "series_as_listed": "Warlord"
    }
   ],
-  "id": 277
+  "id": 277,
+  "years": "1978\u20131986",
+  "format": "Ongoing",
+  "creators": "Mike Grell",
+  "key_note": ""
  },
  {
   "key": "warlord, annual",
@@ -8329,7 +9437,11 @@
     "series_as_listed": "Warlord, Annual"
    }
   ],
-  "id": 278
+  "id": 278,
+  "years": "1982\u20131986",
+  "format": "Annual",
+  "creators": "Mike Grell",
+  "key_note": ""
  },
  {
   "key": "warp",
@@ -8357,7 +9469,11 @@
     "series_as_listed": "Warp"
    }
   ],
-  "id": 279
+  "id": 279,
+  "years": "1983\u20131985",
+  "format": "Ongoing",
+  "creators": "Peter Gillis / Frank Brunner",
+  "key_note": "First Comics' first series"
  },
  {
   "key": "watchmen",
@@ -8385,7 +9501,11 @@
     "series_as_listed": "Watchmen (twelve part series)"
    }
   ],
-  "id": 280
+  "id": 280,
+  "years": "1986",
+  "format": "Limited series",
+  "creators": "Alan Moore / Dave Gibbons",
+  "key_note": "Landmark deconstruction of superheroes"
  },
  {
   "key": "web of spider-man",
@@ -8413,7 +9533,11 @@
     "series_as_listed": "Web of Spider Man"
    }
   ],
-  "id": 281
+  "id": 281,
+  "years": "1985\u20131986",
+  "format": "Ongoing",
+  "creators": "Louise Simonson",
+  "key_note": ""
  },
  {
   "key": "web of spider-man annual",
@@ -8441,7 +9565,11 @@
     "series_as_listed": "Web of Spider Man, Annual"
    }
   ],
-  "id": 282
+  "id": 282,
+  "years": "1985\u20131986",
+  "format": "Annual",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "who's who",
@@ -8479,7 +9607,11 @@
     "series_as_listed": "Who's Who"
    }
   ],
-  "id": 283
+  "id": 283,
+  "years": "1985\u20131986",
+  "format": "Limited series",
+  "creators": "",
+  "key_note": "DC character encyclopedia"
  },
  {
   "key": "wolverine",
@@ -8507,7 +9639,11 @@
     "series_as_listed": "Wolverine (four issue limited series)"
    }
   ],
-  "id": 284
+  "id": 284,
+  "years": "1982",
+  "format": "Limited series",
+  "creators": "Chris Claremont & Frank Miller",
+  "key_note": "First Wolverine solo series"
  },
  {
   "key": "wonder man",
@@ -8535,7 +9671,11 @@
     "series_as_listed": "Wonder Man"
    }
   ],
-  "id": 285
+  "id": 285,
+  "years": "1986",
+  "format": "One-shot",
+  "creators": "David Michelinie / Kerry Gammill",
+  "key_note": ""
  },
  {
   "key": "wonder woman",
@@ -8563,7 +9703,11 @@
     "series_as_listed": "Wonder Woman"
    }
   ],
-  "id": 286
+  "id": 286,
+  "years": "1986",
+  "format": "Ongoing",
+  "creators": "Gerry Conway / Don Heck",
+  "key_note": "Final issue of the series"
  },
  {
   "key": "world's finest",
@@ -8591,7 +9735,11 @@
     "series_as_listed": "World's Finest"
    }
   ],
-  "id": 287
+  "id": 287,
+  "years": "1983",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "x-factor",
@@ -8628,7 +9776,11 @@
     "series_as_listed": "X-Factor"
    }
   ],
-  "id": 288
+  "id": 288,
+  "years": "1986",
+  "format": "Ongoing",
+  "creators": "Bob Layton & Jackson Guice",
+  "key_note": "First Apocalypse (#5\u20136)"
  },
  {
   "key": "x-factor, annual",
@@ -8656,7 +9808,11 @@
     "series_as_listed": "X-Factor, Annual"
    }
   ],
-  "id": 289
+  "id": 289,
+  "years": "1986",
+  "format": "Annual",
+  "creators": "",
+  "key_note": ""
  },
  {
   "key": "x-men and alpha flight",
@@ -8684,7 +9840,11 @@
     "series_as_listed": "X-Men and Alpha Flight (two issue limited series)"
    }
   ],
-  "id": 290
+  "id": 290,
+  "years": "1985",
+  "format": "Limited series",
+  "creators": "Chris Claremont & Paul Smith",
+  "key_note": ""
  },
  {
   "key": "x-men and the micronauts",
@@ -8712,7 +9872,11 @@
     "series_as_listed": "X-Men and the Micronauts (four issue limited series)"
    }
   ],
-  "id": 291
+  "id": 291,
+  "years": "1984",
+  "format": "Limited series",
+  "creators": "Chris Claremont / Butch Guice",
+  "key_note": ""
  },
  {
   "key": "x-men annual",
@@ -8740,7 +9904,11 @@
     "series_as_listed": "X-Men-Annual"
    }
   ],
-  "id": 292
+  "id": 292,
+  "years": "1985",
+  "format": "Annual",
+  "creators": "Chris Claremont / Arthur Adams",
+  "key_note": "The Asgardian Wars"
  },
  {
   "key": "x-men classics",
@@ -8768,7 +9936,11 @@
     "series_as_listed": "X-Men Classics"
    }
   ],
-  "id": 293
+  "id": 293,
+  "years": "c. 1983",
+  "format": "Ongoing",
+  "creators": "",
+  "key_note": "Reprints early X-Men"
  },
  {
   "key": "x-men special edition",
@@ -8796,7 +9968,11 @@
     "series_as_listed": "X-Men Special Edition"
    }
   ],
-  "id": 294
+  "id": 294,
+  "years": "1983",
+  "format": "One-shot",
+  "creators": "",
+  "key_note": "Reprints Giant-Size X-Men #1"
  },
  {
   "key": "x-men-heroes for hope",
@@ -8824,6 +10000,10 @@
     "series_as_listed": "X-Men-Heroes for Hope"
    }
   ],
-  "id": 295
+  "id": 295,
+  "years": "1985",
+  "format": "One-shot",
+  "creators": "",
+  "key_note": "Famine-relief benefit comic with many top creators"
  }
 ]

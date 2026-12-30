@@ -102,11 +102,14 @@ const COLLECTIONS=[
  {key:'singles',name:'Singles',items:G.filter(g=>g.unique_issues===1)},
  {key:'notes',name:'Has Notes / Missing',items:G.filter(g=>g.holdings.some(h=>h.notes))},
  {key:'dupes',name:'Duplicates',items:G.filter(g=>g.holdings.some(h=>h.qty>1))},
+ {key:'era82',name:'1982 & Earlier',items:G.filter(g=>{const y=parseInt(String(g.years).replace(/[^0-9]/g,''));return y&&y<=1982;})},
+ {key:'era8384',name:'1983–84',items:G.filter(g=>/^c?\.? ?198[34]/.test(String(g.years)))},
+ {key:'era85',name:'1985–88',items:G.filter(g=>/^c?\.? ?198[5-8]/.test(String(g.years)))},
 ];
 let view={kind:'home'}, sortMode='series';
 function matches(g,term){
   if(!term)return true;
-  const hay=(g.title+' '+g.publisher+' #'+g.issues_summary+' '+g.holdings.map(h=>'box '+h.box+' #'+h.issues+' '+(h.notes||'')+' '+(h.descriptor||'')).join(' ')).toLowerCase();
+  const hay=(g.title+' '+g.publisher+' '+(g.years||'')+' '+(g.creators||'')+' '+(g.key_note||'')+' #'+g.issues_summary+' '+g.holdings.map(h=>'box '+h.box+' #'+h.issues+' '+(h.notes||'')+' '+(h.descriptor||'')).join(' ')).toLowerCase();
   return term.toLowerCase().split(/\s+/).every(w=>hay.includes(w));
 }
 function sorted(items){
@@ -115,6 +118,8 @@ function sorted(items){
   if(sortMode==='publisher')a.sort((x,y)=>x.publisher.localeCompare(y.publisher)||x.title.localeCompare(y.title));
   if(sortMode==='box')a.sort((x,y)=>x.boxes[0]-y.boxes[0]||x.title.localeCompare(y.title));
   if(sortMode==='biggest')a.sort((x,y)=>y.unique_issues-x.unique_issues);
+  if(sortMode==='year')a.sort((x,y)=>String(x.years).localeCompare(String(y.years))||x.title.localeCompare(y.title));
+  if(sortMode==='value')a.sort((x,y)=>((window.VALUATION?.titles.find(t=>t.id===y.id)?.value_mid)||0)-((window.VALUATION?.titles.find(t=>t.id===x.id)?.value_mid)||0));
   return a;
 }
 function card(g,inBox){
@@ -122,7 +127,7 @@ function card(g,inBox){
   return `<button class="card" onclick="openDetail(${g.id})">
     <img loading="lazy" src="${C[g.cover_id]||''}" alt="${esc(g.title)} cover">
     <div class="meta"><div class="title">${esc(g.title)}</div>
-    <div class="line">#${esc(g.issues_summary)}</div>
+    <div class="line">#${esc(g.issues_summary)}${g.years?' · '+esc(g.years):''}</div>
     ${here.length?`<div class="line" style="color:var(--accent)">in Box ${inBox}: #${esc(here.map(h=>h.issues).join(', #'))}</div>`:''}
     <div class="line"><span class="badge ${esc(g.publisher)}">${esc(g.publisher)}</span> ${g.boxes.map(b=>`<span class="badge">Box ${b}</span>`).join(' ')}</div></div></button>`;
 }
@@ -165,7 +170,7 @@ function render(){
     app.innerHTML=`<main><div class="backbar"><button class="btn" onclick="goHome()">← Collections</button>
       <span class="where">${esc(col.name)}</span><span class="count">${col.items.length} comics · ~${col.items.reduce((a,g)=>a+g.est_issues,0)} issues</span>
       <select onchange="sortMode=this.value;render()">
-        ${[['series','Series A–Z'],['publisher','Publisher'],['box','Box'],['biggest','Biggest run']].map(([v,l])=>`<option value="${v}"${sortMode===v?' selected':''}>${l}</option>`).join('')}
+        ${[['series','Series A–Z'],['publisher','Publisher'],['box','Box'],['biggest','Biggest run'],['year','Year'],['value','Value']].map(([v,l])=>`<option value="${v}"${sortMode===v?' selected':''}>${l}</option>`).join('')}
       </select></div>${grid(col.items,col.box)}</main>`;
     return;
   }
@@ -215,6 +220,12 @@ function renderDetail(){
     <dl class="kv">
       <dt>Issues owned</dt><dd>#${esc(g.issues_summary)} (${g.unique_issues} unique, ~${g.est_issues} counting duplicates)</dd>
       <dt>Publisher</dt><dd>${esc(g.publisher)}${g.publisher_listed.join()!==g.publisher?' <small style="color:var(--muted)">(listed as '+esc(g.publisher_listed.join(', '))+' in spreadsheet)</small>':''}</dd>
+    </dl>
+    <h3>About</h3><dl class="kv">
+      ${g.years?`<dt>Years</dt><dd>${esc(g.years)}</dd>`:''}
+      ${g.format?`<dt>Format</dt><dd>${esc(g.format)}</dd>`:''}
+      ${g.creators?`<dt>Creators</dt><dd>${esc(g.creators)}</dd>`:''}
+      ${g.key_note?`<dt>Key note</dt><dd>${esc(g.key_note)}</dd>`:''}
     </dl>
     ${VMAP[g.id]?`<h3>Value (raw, CAD)</h3><p style="font-size:20px"><b>${money(VMAP[g.id].value_mid)}</b> <small style="color:var(--muted)">range ${money(VMAP[g.id].value_low)}–${money(VMAP[g.id].value_high)}</small></p>
     ${VMAP[g.id].keys.map(k=>`<p style="color:var(--muted)">Key: #${k.issue} ~${money(k.mid)} (${money(k.low)}–${money(k.high)})${k.note?' · '+esc(k.note):''} · <a href="${esc(k.source)}" target="_blank" rel="noopener">source</a></p>`).join('')}`:''}
