@@ -66,6 +66,9 @@ footer{color:var(--muted);text-align:center;padding:24px;font-size:13px}
 .panel{background:var(--panel);border:1px solid #2c2c38;border-radius:14px;padding:16px;margin:14px 0}
 @media(max-width:640px){.barrow{grid-template-columns:104px 1fr 74px}.valtotal{font-size:34px}}
 @media(max-width:640px){.detail{grid-template-columns:1fr!important}.detail>img{max-width:260px;margin:0 auto;width:100%}}
+.tabs{display:flex;gap:8px;margin:14px 0 4px}
+.tabs button{flex:1;padding:12px;border-radius:12px;border:1px solid #2c2c38;background:var(--panel);color:var(--muted);font:inherit;font-weight:700;cursor:pointer}
+.tabs button.active{background:var(--accent);color:#111;border-color:var(--accent)}
 </style>
 </head>
 <body>
@@ -127,13 +130,13 @@ function grid(items,inBox){return items.length?`<div class="grid">${sorted(items
 
 function homeValuation(){
   if(!window.VALUATION) return '';
-  const V=window.VALUATION,t=V.total,money=n=>'$'+Math.round(n).toLocaleString();
+  const V=window.VALUATION,t=V.total,money=n=>'$'+Math.round(n*1.39).toLocaleString();
   const top=V.titles.slice(0,10),maxMid=top[0].value_mid;
   const byPub={};V.titles.forEach(x=>byPub[x.publisher]=(byPub[x.publisher]||0)+x.value_mid);
   const pubs=Object.entries(byPub).sort((a,b)=>b[1]-a[1]).slice(0,6);
   return `<h2>What it's worth</h2>
-  <div class="panel"><div class="valtotal">${money(t.value_mid)} <small style="font-size:18px;color:var(--muted)">USD mid · ${money(t.value_mid*V.cad_rate)} CAD</small></div>
-  <div class="valrange">Range ${money(t.value_low)} – ${money(t.value_high)} USD by condition · raw/ungraded · ${V.as_of}</div>
+  <div class="panel"><div class="valtotal">${money(t.value_mid)} <small style="font-size:18px;color:var(--muted)">CAD mid · US$${Math.round(t.value_mid).toLocaleString()} USD</small></div>
+  <div class="valrange">Range ${money(t.value_low)} – ${money(t.value_high)} CAD by condition · raw/ungraded · ${V.as_of}</div>
   <div class="rangebar"><i style="left:${(t.value_mid-t.value_low)/(t.value_high-t.value_low)*100}%"></i></div>
   <button class="btn" onclick="openValuation()">Full valuation: top 20, charts, trending →</button></div>
   <h2>Top 10 titles</h2>
@@ -179,7 +182,7 @@ function render(){
     <div class="stat"><b>${byPub('Marvel').length}</b><small>Marvel</small></div>
     <div class="stat"><b>${byPub('DC').length}</b><small>DC</small></div>
   </div></header>
-  <main>
+  <main><div class="tabs"><button class="active" onclick="goHome()">📚 Collection</button><button class="" onclick="openValuation()">💰 Valuation</button></div>
     <h2>Spotlight</h2><div class="spot">${spot.map(g=>`<button onclick="openDetail(${g.id})"><img src="${C[g.cover_id]||''}" alt=""><small>${esc(g.title)} #${esc(g.issues_summary)}</small></button>`).join('')}</div>
     <h2>Collections</h2>
     <div class="tiles">${COLLECTIONS.map(c=>`<button class="tile" onclick="openCollection('${c.key}')">
@@ -187,7 +190,6 @@ function render(){
       <div class="count">${c.items.length} comics · ~${c.items.reduce((a,g)=>a+g.est_issues,0)} issues</div>
       <div class="thumbs">${c.items.slice(0,4).map(g=>`<img loading="lazy" src="${C[g.cover_id]||''}" alt="">`).join('')}</div>
     </button>`).join('')}</div>
-    ${homeValuation()}
   </main>`;
 }
 function parseIssues(s){const out=[];for(const part of String(s).split(',')){const p=part.trim(),m=p.match(/^(\d+)-(\d+)$/);if(m)for(let i=+m[1];i<=+m[2];i++)out.push(i);else if(/^\d+$/.test(p))out.push(+p);}return out;}
@@ -214,7 +216,7 @@ function renderDetail(){
       <dt>Issues owned</dt><dd>#${esc(g.issues_summary)} (${g.unique_issues} unique, ~${g.est_issues} counting duplicates)</dd>
       <dt>Publisher</dt><dd>${esc(g.publisher)}${g.publisher_listed.join()!==g.publisher?' <small style="color:var(--muted)">(listed as '+esc(g.publisher_listed.join(', '))+' in spreadsheet)</small>':''}</dd>
     </dl>
-    ${VMAP[g.id]?`<h3>Value (raw, USD)</h3><p style="font-size:20px"><b>${money(VMAP[g.id].value_mid)}</b> <small style="color:var(--muted)">range ${money(VMAP[g.id].value_low)}–${money(VMAP[g.id].value_high)}</small></p>
+    ${VMAP[g.id]?`<h3>Value (raw, CAD)</h3><p style="font-size:20px"><b>${money(VMAP[g.id].value_mid)}</b> <small style="color:var(--muted)">range ${money(VMAP[g.id].value_low)}–${money(VMAP[g.id].value_high)}</small></p>
     ${VMAP[g.id].keys.map(k=>`<p style="color:var(--muted)">Key: #${k.issue} ~${money(k.mid)} (${money(k.low)}–${money(k.high)})${k.note?' · '+esc(k.note):''} · <a href="${esc(k.source)}" target="_blank" rel="noopener">source</a></p>`).join('')}`:''}
     <h3>Where they live</h3>
     <table class="holdings"><thead><tr><th>Issues</th><th>Box</th><th>Copies</th><th></th></tr></thead><tbody>
@@ -229,10 +231,10 @@ function renderDetail(){
 }
 
 const V=window.VALUATION, VMAP={}; (V?V.titles:[]).forEach(t=>VMAP[t.id]=t);
-const money=n=>'$'+Math.round(n).toLocaleString();
+const CAD=1.39; const money=n=>'$'+Math.round(n*CAD).toLocaleString()+' CAD'; const moneyShort=n=>'$'+Math.round(n*CAD).toLocaleString();
 function openValuation(){view={kind:'valuation'};q.value='';render();window.scrollTo(0,0);}
 function renderValuation(){
-  const t=V.total, cad=n=>money(n*V.cad_rate);
+  const t=V.total, cad=n=>money(n);
   const top=V.titles.slice(0,20), maxMid=top[0].value_mid;
   const byPub={}, byBox={1:0,2:0,3:0,4:0,5:0};
   V.titles.forEach(x=>{byPub[x.publisher]=(byPub[x.publisher]||0)+x.value_mid;
@@ -243,10 +245,10 @@ function renderValuation(){
   const buckets=[[0,5],[5,10],[10,20],[20,40],[40,80],[80,1e9]];
   const hist=buckets.map(([a,b])=>V.titles.filter(x=>x.value_mid>=a&&x.value_mid<b).length);
   const histMax=Math.max(...hist);
-  app.innerHTML=`<main><div class="backbar"><button class="btn" onclick="goHome()">← Collections</button><span class="where">Valuation</span>
+  app.innerHTML=`<main><div class="tabs"><button class="" onclick="goHome()">📚 Collection</button><button class="active" onclick="openValuation()">💰 Valuation</button></div><div class="backbar"><span class="where">Valuation</span>
   <span class="count">raw / ungraded · ${V.as_of}</span></div>
-  <div class="panel"><div class="valtotal">${money(t.value_mid)} <small style="font-size:18px;color:var(--muted)">USD mid · ${cad(t.value_mid)} CAD</small></div>
-  <div class="valrange">Range ${money(t.value_low)} – ${money(t.value_high)} USD (${cad(t.value_low)} – ${cad(t.value_high)} CAD) depending on condition.
+  <div class="panel"><div class="valtotal">${money(t.value_mid)} <small style="font-size:18px;color:var(--muted)">CAD mid · US$${Math.round(t.value_mid).toLocaleString()} USD</small></div>
+  <div class="valrange">Range ${money(t.value_low)} – ${money(t.value_high)} CAD depending on condition (converted at 1 USD = 1.39 CAD).
   Top 10 titles = ${conc}% of value. Bulk liquidation would fetch far less: common mid-80s books trade at $0.10–0.63/book in long-box lots.</div>
   <div class="rangebar"><i style="left:${(t.value_mid-t.value_low)/(t.value_high-t.value_low)*100}%"></i></div>
   <p style="color:var(--muted)">Method: key issues priced individually from PriceCharting / GoCollect / eBay sold (source links on each comic);
