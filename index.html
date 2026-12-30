@@ -108,6 +108,14 @@ footer{color:var(--muted);text-align:center;padding:24px;font-size:13px}
 .statchip small{color:var(--muted);font-size:12px}
 .fineprint ul{margin:8px 0;padding-left:18px;line-height:1.55}
 .fineprint li{margin:5px 0}
+
+.rangewrap{position:relative;margin:18px 0 6px}
+.rangebar2{height:12px;border-radius:7px;background:linear-gradient(90deg,#4a3d16,var(--accent),#ffe9a8)}
+.rangemark{position:absolute;top:-5px;width:4px;height:22px;background:#fff;border-radius:2px;transform:translateX(-50%);box-shadow:0 0 0 2px #101014}
+.rangelabels2{position:relative;height:44px;color:var(--muted);font-size:13px}
+.rangelabels2 b{color:var(--text)}
+.rangelabels2 .rl{position:absolute;left:0}.rangelabels2 .rr{position:absolute;right:0;text-align:right}
+.rangelabels2 .rm{position:absolute;transform:translateX(-50%);text-align:center}
 </style>
 </head>
 <body>
@@ -307,12 +315,12 @@ function renderValuation(){
   <div class="panel">
   <div class="vallabel">Estimated value · raw / ungraded</div>
   <div class="valtotal">${money(t.value_mid)} <small style="font-size:16px;color:var(--muted)">CAD</small></div>
-  <div class="rangebar"><i style="left:${(t.value_mid-t.value_low)/(t.value_high-t.value_low)*100}%"></i></div>
-  <div class="rangelabels"><span><b>${money(t.value_low)}</b><br>quick sale</span><span style="text-align:center"><b>${money(t.value_mid)}</b><br>typical</span><span style="text-align:right"><b>${money(t.value_high)}</b><br>high grade</span></div>
+  <div class="rangewrap"><div class="rangebar2"></div><div class="rangemark" style="left:${(t.value_mid-t.value_low)/(t.value_high-t.value_low)*100}%"></div></div>
+  <div class="rangelabels2"><span class="rl"><b>${money(t.value_low)}</b><br>quick sale</span><span class="rm" style="left:${(t.value_mid-t.value_low)/(t.value_high-t.value_low)*100}%"><b>${money(t.value_mid)}</b><br>typical ▲</span><span class="rr"><b>${money(t.value_high)}</b><br>high grade</span></div>
   <div class="statrow">
     <div class="statchip"><b>${conc}%</b><small>in top 10 titles</small></div>
     <div class="statchip"><b>${money(t.value_mid/1294)}</b><small>avg per issue</small></div>
-    <div class="statchip"><b>US$${Math.round(t.value_mid).toLocaleString()}</b><small>USD equivalent</small></div>
+    <div class="statchip"><b>295</b><small>titles · ~1,294 issues</small></div>
   </div>
   <details class="fineprint"><summary>How this was valued</summary>
   <ul>
