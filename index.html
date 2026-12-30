@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comic Collection</title>
+<style>
+:root{--bg:#101014;--panel:#1a1a21;--panel2:#22222c;--text:#f2f0e9;--muted:#a7a49b;--accent:#e8b93c;--marvel:#d43a2f;--dc:#2f6fd4;--radius:14px}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent)}button{font:inherit;cursor:pointer}
+header{padding:22px 18px 8px;max-width:1200px;margin:0 auto}
+h1{margin:0;font-size:34px;letter-spacing:.5px;text-transform:uppercase}
+h1 span{color:var(--accent)}
+.sub{color:var(--muted);margin-top:4px}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+.stat{background:var(--panel);border:1px solid #2c2c38;border-radius:var(--radius);padding:12px 16px;min-width:110px}
+.stat b{font-size:24px;display:block}.stat small{color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.searchbar{position:sticky;top:0;z-index:20;background:rgba(16,16,20,.94);backdrop-filter:blur(6px);padding:10px 18px;border-bottom:1px solid #26262f}
+.searchbar .inner{max-width:1200px;margin:0 auto;display:flex;gap:8px;align-items:center}
+input[type=search]{flex:1;background:var(--panel2);border:1px solid #34343f;color:var(--text);border-radius:999px;padding:12px 18px;font-size:16px;outline:none}
+input[type=search]:focus{border-color:var(--accent)}
+.btn{background:var(--panel2);color:var(--text);border:1px solid #34343f;border-radius:999px;padding:11px 16px;white-space:nowrap}
+.btn:active{transform:scale(.97)}
+main{max-width:1200px;margin:0 auto;padding:16px 18px 60px}
+h2{font-size:15px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin:22px 0 10px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.tile{background:var(--panel);border:1px solid #2c2c38;border-radius:var(--radius);padding:14px;text-align:left;color:var(--text);display:block;width:100%}
+.tile:hover{border-color:var(--accent)}
+.tile .name{font-size:19px;font-weight:700}
+.tile .count{color:var(--muted);font-size:13px;margin:2px 0 10px}
+.tile .thumbs{display:flex;gap:6px}
+.tile .thumbs img{width:52px;height:78px;object-fit:cover;border-radius:6px;background:#000}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+@media(max-width:560px){.grid{grid-template-columns:repeat(auto-fill,minmax(108px,1fr));gap:10px}h1{font-size:27px}}
+.card{background:var(--panel);border:1px solid #2c2c38;border-radius:var(--radius);overflow:hidden;text-align:left;color:var(--text);padding:0;width:100%}
+.card img{width:100%;aspect-ratio:2/3;object-fit:cover;display:block;background:#000}
+.card .meta{padding:9px 10px 11px}
+.card .title{font-weight:650;font-size:14px;line-height:1.25}
+.card .line{color:var(--muted);font-size:12px;margin-top:3px}
+.badge{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:2px 7px;border-radius:999px;background:#333;color:#fff;vertical-align:1px}
+.badge.Marvel{background:var(--marvel)}.badge.DC{background:var(--dc)}
+.backbar{display:flex;align-items:center;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+.backbar .where{font-size:22px;font-weight:750}
+.backbar .count{color:var(--muted)}
+select{background:var(--panel2);color:var(--text);border:1px solid #34343f;border-radius:999px;padding:10px 14px;margin-left:auto}
+.detail{display:grid;grid-template-columns:minmax(220px,340px) 1fr;gap:24px;align-items:start}
+@media(max-width:640px){.detail{grid-template-columns:1fr}.detail img{max-width:320px;margin:0 auto}}
+.detail img{width:100%;border-radius:var(--radius);display:block}
+.detail h2{font-size:28px;color:var(--text);text-transform:none;letter-spacing:0;margin:0 0 6px}
+.kv{display:grid;grid-template-columns:150px 1fr;gap:8px 14px;margin:18px 0}
+.kv dt{color:var(--muted)}.kv dd{margin:0}
+.notes{background:var(--panel);border-left:4px solid var(--accent);padding:12px 16px;border-radius:8px}
+.empty{color:var(--muted);text-align:center;padding:50px 0}
+.spot{display:flex;gap:10px;overflow-x:auto;padding-bottom:8px}
+.spot button{flex:0 0 auto;background:none;border:none;padding:0;color:var(--text)}
+.spot img{height:170px;aspect-ratio:2/3;object-fit:cover;border-radius:10px;display:block}
+.spot small{display:block;margin-top:5px;color:var(--muted);max-width:113px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+footer{color:var(--muted);text-align:center;padding:24px;font-size:13px}
+</style>
+</head>
+<body>
+<div class="searchbar"><div class="inner">
+  <input id="q" type="search" placeholder="Search series, publisher, issue, notes, box…" autocomplete="off">
+  <button class="btn" id="randomBtn" title="Random pull">🎲 Random</button>
+</div></div>
+<div id="app"></div>
+<footer>Cover shown is the representative first issue of each run · data as listed in the original spreadsheet</footer>
+<script src="assets/data.js"></script>
+<script src="assets/covers-01.js"></script><script src="assets/covers-02.js"></script>
+<script src="assets/covers-03.js"></script><script src="assets/covers-04.js"></script>
+<script src="assets/covers-05.js"></script><script src="assets/covers-06.js"></script>
+<script src="assets/covers-07.js"></script><script src="assets/covers-08.js"></script>
+<script>
+const E=window.ENTRIES, C=window.COVERS||{};
+const app=document.getElementById('app'), q=document.getElementById('q');
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const totalIssues=E.reduce((a,e)=>a+(e.est_issues||1),0);
+const byPub=p=>E.filter(e=>e.publisher===p);
+const INDIE=['Americomics','Archie','Beanworld','Blackthorne','Capital','Comico','Red Circle','Marvel/DC'];
+const COLLECTIONS=[
+ {key:'all',name:'All Comics',items:E},
+ {key:'marvel',name:'Marvel',items:byPub('Marvel')},
+ {key:'dc',name:'DC',items:byPub('DC')},
+ ...['Star','Eclipse','Epic','First','Pacific'].map(p=>({key:p.toLowerCase(),name:p,items:byPub(p)})),
+ {key:'indies',name:'Indies & Other',items:E.filter(e=>INDIE.includes(e.publisher))},
+ ...[1,2,3,4,5].map(b=>({key:'box'+b,name:'Box '+b,items:E.filter(e=>e.box===b)})),
+ {key:'runs',name:'Runs',items:E.filter(e=>(e.est_issues||1)>1)},
+ {key:'singles',name:'Singles',items:E.filter(e=>(e.est_issues||1)===1)},
+ {key:'notes',name:'Has Notes / Missing',items:E.filter(e=>e.notes)},
+ {key:'dupes',name:'Duplicates',items:E.filter(e=>(e.qty||1)>1)},
+];
+let view={kind:'home'}, sortMode='series';
+function matches(e,term){
+  if(!term)return true;
+  const hay=(e.series_clean+' '+e.publisher+' #'+e.issues+' box '+e.box+' '+(e.notes||'')).toLowerCase();
+  return term.toLowerCase().split(/\s+/).every(w=>hay.includes(w));
+}
+function sorted(items){
+  const a=[...items];
+  if(sortMode==='series')a.sort((x,y)=>x.series_clean.localeCompare(y.series_clean));
+  if(sortMode==='publisher')a.sort((x,y)=>x.publisher.localeCompare(y.publisher)||x.series_clean.localeCompare(y.series_clean));
+  if(sortMode==='box')a.sort((x,y)=>x.box-y.box||x.series_clean.localeCompare(y.series_clean));
+  if(sortMode==='biggest')a.sort((x,y)=>(y.est_issues||1)-(x.est_issues||1));
+  return a;
+}
+function card(e){
+  return `<button class="card" onclick="openDetail(${e.id})">
+    <img loading="lazy" src="${C[e.id]||''}" alt="${esc(e.series_clean)} cover">
+    <div class="meta"><div class="title">${esc(e.series_clean)}</div>
+    <div class="line">#${esc(e.issues)} · Box ${e.box}${(e.qty||1)>1?' · ×'+e.qty:''}</div>
+    <div class="line"><span class="badge ${esc(e.publisher)}">${esc(e.publisher)}</span></div></div></button>`;
+}
+function grid(items){return items.length?`<div class="grid">${sorted(items).map(card).join('')}</div>`:`<div class="empty">Nothing matches. Clear the search to see everything.</div>`}
+function render(){
+  const term=q.value.trim();
+  if(view.kind==='detail'){renderDetail();return;}
+  if(term){ // global / scoped search results
+    const pool=view.kind==='collection'?view.col.items:E;
+    const res=pool.filter(e=>matches(e,term));
+    app.innerHTML=`<main><div class="backbar"><button class="btn" onclick="clearSearch()">← Back</button>
+      <span class="where">“${esc(term)}”</span><span class="count">${res.length} match${res.length===1?'':'es'}${view.kind==='collection'?' in '+esc(view.col.name):''}</span></div>${grid(res)}</main>`;
+    return;
+  }
+  if(view.kind==='collection'){
+    const col=view.col;
+    app.innerHTML=`<main><div class="backbar"><button class="btn" onclick="goHome()">← Collections</button>
+      <span class="where">${esc(col.name)}</span><span class="count">${col.items.length} entries · ~${col.items.reduce((a,e)=>a+(e.est_issues||1),0)} issues</span>
+      <select onchange="sortMode=this.value;render()">
+        ${[['series','Series A–Z'],['publisher','Publisher'],['box','Box'],['biggest','Biggest run']].map(([v,l])=>`<option value="${v}"${sortMode===v?' selected':''}>${l}</option>`).join('')}
+      </select></div>${grid(col.items)}</main>`;
+    return;
+  }
+  const spot=['Watchmen','Batman-The Dark Knight','Crisis on Infinite Earths','Marvel Super Heroes Secret Wars','ROM','The New Teen Titans (1984)','Wolverine (four issue limited series)','Swamp Thing Annual']
+    .map(n=>E.find(e=>e.series_clean.startsWith(n.split(' (')[0]))).filter(Boolean);
+  app.innerHTML=`
+  <header><h1>Comic <span>Collection</span></h1>
+  <div class="sub">Five long boxes of mostly mid-80s gold — tap a collection to flip through it.</div>
+  <div class="stats">
+    <div class="stat"><b>${E.length}</b><small>Entries</small></div>
+    <div class="stat"><b>~${totalIssues.toLocaleString()}</b><small>Issues</small></div>
+    <div class="stat"><b>5</b><small>Boxes</small></div>
+    <div class="stat"><b>${byPub('Marvel').length}</b><small>Marvel</small></div>
+    <div class="stat"><b>${byPub('DC').length}</b><small>DC</small></div>
+  </div></header>
+  <main>
+    <h2>Spotlight</h2><div class="spot">${spot.map(e=>`<button onclick="openDetail(${e.id})"><img src="${C[e.id]||''}" alt=""><small>${esc(e.series_clean)} #${esc(e.issues)}</small></button>`).join('')}</div>
+    <h2>Collections</h2>
+    <div class="tiles">${COLLECTIONS.map(c=>`<button class="tile" onclick="openCollection('${c.key}')">
+      <div class="name">${esc(c.name)}</div>
+      <div class="count">${c.items.length} entries · ~${c.items.reduce((a,e)=>a+(e.est_issues||1),0)} issues</div>
+      <div class="thumbs">${c.items.slice(0,4).map(e=>`<img loading="lazy" src="${C[e.id]||''}" alt="">`).join('')}</div>
+    </button>`).join('')}</div>
+  </main>`;
+}
+function renderDetail(){
+  const e=E.find(x=>x.id===view.id); if(!e){goHome();return;}
+  const pool=view.pool||E, idx=pool.findIndex(x=>x.id===e.id);
+  const prev=pool[idx-1], next=pool[idx+1];
+  app.innerHTML=`<main><div class="backbar"><button class="btn" onclick="backFromDetail()">← ${esc(view.backLabel||'Back')}</button>
+    ${prev?`<button class="btn" onclick="openDetail(${prev.id},true)">‹ Prev</button>`:''}
+    ${next?`<button class="btn" onclick="openDetail(${next.id},true)">Next ›</button>`:''}</div>
+  <div class="detail"><img src="${C[e.id]||''}" alt="${esc(e.series_clean)} cover">
+  <div><h2>${esc(e.series_clean)}</h2>
+    <span class="badge ${esc(e.publisher)}">${esc(e.publisher)}</span>
+    <dl class="kv">
+      <dt>Issues</dt><dd>#${esc(e.issues)}</dd>
+      <dt>Box</dt><dd>${e.box}</dd>
+      <dt>Copies</dt><dd>${e.qty||1}</dd>
+      <dt>Est. issues</dt><dd>${e.est_issues||1}</dd>
+      <dt>Publisher</dt><dd>${esc(e.publisher)} <small style="color:var(--muted)">(as listed in spreadsheet)</small></dd>
+    </dl>
+    ${e.notes?`<div class="notes"><b>Notes:</b> ${esc(e.notes)}</div>`:''}
+    <p style="color:var(--muted)">${(e.est_issues||1)>1?'Cover shown: first issue of the run.':''}
+    ${e.cover_source_url?` <a href="${esc(e.cover_source_url)}" target="_blank" rel="noopener">Cover source</a>`:''}</p>
+  </div></div></main>`;
+  window.scrollTo(0,0);
+}
+let savedScroll=0;
+function openCollection(key){view={kind:'collection',col:COLLECTIONS.find(c=>c.key===key)};q.value='';render();window.scrollTo(0,0);}
+function goHome(){view={kind:'home'};q.value='';render();window.scrollTo(0,0);}
+function clearSearch(){q.value='';render();}
+function openDetail(id,keep){
+  if(!keep){savedScroll=window.scrollY;
+    const term=q.value.trim();
+    const pool=term?(view.kind==='collection'?view.col.items:E).filter(e=>matches(e,term)):(view.kind==='collection'?view.col.items:E);
+    view={kind:'detail',id,pool,backLabel:term?'Search results':(view.kind==='collection'?view.col.name:'Collections'),prev:view};
+  } else view.id=id;
+  render();
+}
+function backFromDetail(){view=view.prev||{kind:'home'};render();window.scrollTo(0,savedScroll);}
+document.getElementById('randomBtn').onclick=()=>{q.value='';view={kind:'home'};openDetail(E[Math.floor(Math.random()*E.length)].id);};
+q.addEventListener('input',()=>{if(view.kind==='detail')view={kind:'home'};render();});
+document.addEventListener('keydown',e=>{
+  if(e.key==='/'&&document.activeElement!==q){e.preventDefault();q.focus();}
+  if(e.key==='Escape'){if(view.kind==='detail')backFromDetail();else clearSearch();}
+});
+render();
+</script>
+</body>
+</html>
