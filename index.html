@@ -84,6 +84,14 @@ footer{color:var(--muted);text-align:center;padding:24px;font-size:13px}
 .holdingrow{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 0;border-bottom:1px solid #23232d}
 .holdingrow:last-child{border-bottom:0}
 @media(max-width:640px){.detailhero h2{font-size:26px}.bigvalue{font-size:30px}}
+
+.holdingrow>span:first-child{flex:1;min-width:0}
+.boxbadge{flex:none;white-space:nowrap;border-radius:999px;font-weight:800;font-size:13px;padding:7px 14px;letter-spacing:.04em;text-transform:uppercase}
+.keyrow{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:9px 0;border-top:1px solid #23232d}
+.keyrow:first-of-type{margin-top:12px}
+.keyrow .knote{color:var(--muted);font-size:14px;text-align:right}
+.factcard .kv{grid-template-columns:128px 1fr;align-items:baseline;margin:4px 0 8px}
+@media(max-width:640px){.factcard .kv{grid-template-columns:108px 1fr}}
 </style>
 </head>
 <body>
@@ -245,12 +253,12 @@ function renderDetail(){
   </div>
   ${v?`<div class="factcard"><h3>Value · raw, CAD</h3>
     <div class="bigvalue">${money(v.value_mid)} <small style="font-size:15px;color:var(--muted);font-weight:600">likely ${money(v.value_low)} – ${money(v.value_high)} by condition</small></div>
-    ${v.keys.map(k=>`<p style="color:var(--muted);margin:8px 0 0">Key issue #${k.issue} ≈ <b style="color:var(--text)">${money(k.mid)}</b>${k.note?' · '+esc(k.note):''} · <a href="${esc(k.source)}" target="_blank" rel="noopener">source</a></p>`).join('')}
+    ${v.keys.map(k=>`<div class="keyrow"><span>Key issue <b>#${k.issue}</b> ≈ <b>${money(k.mid)}</b></span><span class="knote">${k.note?esc(k.note)+' · ':''}<a href="${esc(k.source)}" target="_blank" rel="noopener">source</a></span></div>`).join('')}
   </div>`:''}
   <div class="factcard"><h3>Where they live</h3>
     ${g.holdings.map(h=>`<div class="holdingrow"><span><b>#${esc(h.issues)}</b>${h.qty>1?' ×'+h.qty+' copies':''}
       ${h.descriptor||h.notes?`<br><small style="color:var(--muted)">${esc([h.descriptor,h.notes].filter(Boolean).join(' · '))}</small>`:''}</span>
-      <span class="badge" style="background:${BOXCOLORS[h.box]};color:#111;font-size:13px;padding:5px 11px">Box ${h.box}</span></div>`).join('')}
+      <span class="boxbadge" style="background:${BOXCOLORS[h.box]};color:#111">Box ${h.box}</span></div>`).join('')}
     ${issueMap(g)}
   </div>
   ${(g.creators||g.years)?`<div class="factcard"><h3>About</h3><dl class="kv">
