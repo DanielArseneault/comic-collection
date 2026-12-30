@@ -124,6 +124,28 @@ function card(g,inBox){
     <div class="line"><span class="badge ${esc(g.publisher)}">${esc(g.publisher)}</span> ${g.boxes.map(b=>`<span class="badge">Box ${b}</span>`).join(' ')}</div></div></button>`;
 }
 function grid(items,inBox){return items.length?`<div class="grid">${sorted(items).map(g=>card(g,inBox)).join('')}</div>`:`<div class="empty">Nothing matches. Clear the search to see everything.</div>`}
+
+function homeValuation(){
+  if(!window.VALUATION) return '';
+  const V=window.VALUATION,t=V.total,money=n=>'$'+Math.round(n).toLocaleString();
+  const top=V.titles.slice(0,10),maxMid=top[0].value_mid;
+  const byPub={};V.titles.forEach(x=>byPub[x.publisher]=(byPub[x.publisher]||0)+x.value_mid);
+  const pubs=Object.entries(byPub).sort((a,b)=>b[1]-a[1]).slice(0,6);
+  return `<h2>What it's worth</h2>
+  <div class="panel"><div class="valtotal">${money(t.value_mid)} <small style="font-size:18px;color:var(--muted)">USD mid · ${money(t.value_mid*V.cad_rate)} CAD</small></div>
+  <div class="valrange">Range ${money(t.value_low)} – ${money(t.value_high)} USD by condition · raw/ungraded · ${V.as_of}</div>
+  <div class="rangebar"><i style="left:${(t.value_mid-t.value_low)/(t.value_high-t.value_low)*100}%"></i></div>
+  <button class="btn" onclick="openValuation()">Full valuation: top 20, charts, trending →</button></div>
+  <h2>Top 10 titles</h2>
+  ${top.map((x,i)=>`<button class="toprow" onclick="openDetail(${x.id})"><b>${i+1}</b><img loading="lazy" src="${C[x.cover_id]||''}" alt="">
+    <span><b>${esc(x.title)}</b> <small style="color:var(--muted)">#${esc(x.issues_summary)} · ${esc(x.publisher)}</small>
+    <span style="display:block;height:8px;background:#23232d;border-radius:4px;margin-top:5px"><i style="display:block;height:100%;width:${x.value_mid/maxMid*100}%;background:var(--accent);border-radius:4px"></i></span></span>
+    <span style="text-align:right"><b>${money(x.value_mid)}</b><br><small style="color:var(--muted)">${money(x.value_low)}–${money(x.value_high)}</small></span></button>`).join('')}
+  <div class="panel"><h2 style="margin-top:0">Value by publisher</h2>
+  ${pubs.map(([p,v])=>`<div class="barrow"><span>${esc(p)}</span><span class="bar"><i style="width:${v/pubs[0][1]*100}%"></i></span><b>${money(v)}</b></div>`).join('')}
+  <p style="color:var(--muted)">🔥 Trending: Secret Wars spiking on Avengers: Doomsday (#8 ~$260 raw) · Wolverine #1 rising · Copper Age index softening late 2026.</p></div>`;
+}
+
 function render(){
   const term=q.value.trim();
   if(view.kind==='detail'){renderDetail();return;}
@@ -165,6 +187,7 @@ function render(){
       <div class="count">${c.items.length} comics · ~${c.items.reduce((a,g)=>a+g.est_issues,0)} issues</div>
       <div class="thumbs">${c.items.slice(0,4).map(g=>`<img loading="lazy" src="${C[g.cover_id]||''}" alt="">`).join('')}</div>
     </button>`).join('')}</div>
+    ${homeValuation()}
   </main>`;
 }
 function parseIssues(s){const out=[];for(const part of String(s).split(',')){const p=part.trim(),m=p.match(/^(\d+)-(\d+)$/);if(m)for(let i=+m[1];i<=+m[2];i++)out.push(i);else if(/^\d+$/.test(p))out.push(+p);}return out;}
