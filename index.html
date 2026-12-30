@@ -71,107 +71,123 @@ footer{color:var(--muted);text-align:center;padding:24px;font-size:13px}
 <script src="assets/covers-05.js"></script><script src="assets/covers-06.js"></script>
 <script src="assets/covers-07.js"></script><script src="assets/covers-08.js"></script>
 <script>
-const E=window.ENTRIES, C=window.COVERS||{};
+const G=window.GROUPS, C=window.COVERS||{};
 const app=document.getElementById('app'), q=document.getElementById('q');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const totalIssues=E.reduce((a,e)=>a+(e.est_issues||1),0);
-const byPub=p=>E.filter(e=>e.publisher===p);
+const totalIssues=G.reduce((a,g)=>a+g.est_issues,0);
+const totalHoldings=G.reduce((a,g)=>a+g.holdings.length,0);
+const byPub=p=>G.filter(g=>g.publisher===p);
 const INDIE=['Americomics','Archie','Beanworld','Blackthorne','Capital','Comico','Red Circle','Marvel/DC'];
 const COLLECTIONS=[
- {key:'all',name:'All Comics',items:E},
+ {key:'all',name:'All Comics',items:G},
  {key:'marvel',name:'Marvel',items:byPub('Marvel')},
  {key:'dc',name:'DC',items:byPub('DC')},
  ...['Star','Eclipse','Epic','First','Pacific'].map(p=>({key:p.toLowerCase(),name:p,items:byPub(p)})),
- {key:'indies',name:'Indies & Other',items:E.filter(e=>INDIE.includes(e.publisher))},
- ...[1,2,3,4,5].map(b=>({key:'box'+b,name:'Box '+b,items:E.filter(e=>e.box===b)})),
- {key:'runs',name:'Runs',items:E.filter(e=>(e.est_issues||1)>1)},
- {key:'singles',name:'Singles',items:E.filter(e=>(e.est_issues||1)===1)},
- {key:'notes',name:'Has Notes / Missing',items:E.filter(e=>e.notes)},
- {key:'dupes',name:'Duplicates',items:E.filter(e=>(e.qty||1)>1)},
+ {key:'indies',name:'Indies & Other',items:G.filter(g=>INDIE.includes(g.publisher))},
+ ...[1,2,3,4,5].map(b=>({key:'box'+b,name:'Box '+b,box:b,items:G.filter(g=>g.boxes.includes(b))})),
+ {key:'runs',name:'Runs',items:G.filter(g=>g.unique_issues>1)},
+ {key:'singles',name:'Singles',items:G.filter(g=>g.unique_issues===1)},
+ {key:'notes',name:'Has Notes / Missing',items:G.filter(g=>g.holdings.some(h=>h.notes))},
+ {key:'dupes',name:'Duplicates',items:G.filter(g=>g.holdings.some(h=>h.qty>1))},
 ];
 let view={kind:'home'}, sortMode='series';
-function matches(e,term){
+function matches(g,term){
   if(!term)return true;
-  const hay=(e.series_clean+' '+e.publisher+' #'+e.issues+' box '+e.box+' '+(e.notes||'')).toLowerCase();
+  const hay=(g.title+' '+g.publisher+' #'+g.issues_summary+' '+g.holdings.map(h=>'box '+h.box+' #'+h.issues+' '+(h.notes||'')+' '+(h.descriptor||'')).join(' ')).toLowerCase();
   return term.toLowerCase().split(/\s+/).every(w=>hay.includes(w));
 }
 function sorted(items){
   const a=[...items];
-  if(sortMode==='series')a.sort((x,y)=>x.series_clean.localeCompare(y.series_clean));
-  if(sortMode==='publisher')a.sort((x,y)=>x.publisher.localeCompare(y.publisher)||x.series_clean.localeCompare(y.series_clean));
-  if(sortMode==='box')a.sort((x,y)=>x.box-y.box||x.series_clean.localeCompare(y.series_clean));
-  if(sortMode==='biggest')a.sort((x,y)=>(y.est_issues||1)-(x.est_issues||1));
+  if(sortMode==='series')a.sort((x,y)=>x.title.localeCompare(y.title));
+  if(sortMode==='publisher')a.sort((x,y)=>x.publisher.localeCompare(y.publisher)||x.title.localeCompare(y.title));
+  if(sortMode==='box')a.sort((x,y)=>x.boxes[0]-y.boxes[0]||x.title.localeCompare(y.title));
+  if(sortMode==='biggest')a.sort((x,y)=>y.unique_issues-x.unique_issues);
   return a;
 }
-function card(e){
-  return `<button class="card" onclick="openDetail(${e.id})">
-    <img loading="lazy" src="${C[e.id]||''}" alt="${esc(e.series_clean)} cover">
-    <div class="meta"><div class="title">${esc(e.series_clean)}</div>
-    <div class="line">#${esc(e.issues)} · Box ${e.box}${(e.qty||1)>1?' · ×'+e.qty:''}</div>
-    <div class="line"><span class="badge ${esc(e.publisher)}">${esc(e.publisher)}</span></div></div></button>`;
+function card(g,inBox){
+  const here=inBox?g.holdings.filter(h=>h.box===inBox):[];
+  return `<button class="card" onclick="openDetail(${g.id})">
+    <img loading="lazy" src="${C[g.cover_id]||''}" alt="${esc(g.title)} cover">
+    <div class="meta"><div class="title">${esc(g.title)}</div>
+    <div class="line">#${esc(g.issues_summary)}</div>
+    ${here.length?`<div class="line" style="color:var(--accent)">in Box ${inBox}: #${esc(here.map(h=>h.issues).join(', #'))}</div>`:''}
+    <div class="line"><span class="badge ${esc(g.publisher)}">${esc(g.publisher)}</span> ${g.boxes.map(b=>`<span class="badge">Box ${b}</span>`).join(' ')}</div></div></button>`;
 }
-function grid(items){return items.length?`<div class="grid">${sorted(items).map(card).join('')}</div>`:`<div class="empty">Nothing matches. Clear the search to see everything.</div>`}
+function grid(items,inBox){return items.length?`<div class="grid">${sorted(items).map(g=>card(g,inBox)).join('')}</div>`:`<div class="empty">Nothing matches. Clear the search to see everything.</div>`}
 function render(){
   const term=q.value.trim();
   if(view.kind==='detail'){renderDetail();return;}
-  if(term){ // global / scoped search results
-    const pool=view.kind==='collection'?view.col.items:E;
-    const res=pool.filter(e=>matches(e,term));
+  if(term){
+    const pool=view.kind==='collection'?view.col.items:G;
+    const res=pool.filter(g=>matches(g,term));
     app.innerHTML=`<main><div class="backbar"><button class="btn" onclick="clearSearch()">← Back</button>
-      <span class="where">“${esc(term)}”</span><span class="count">${res.length} match${res.length===1?'':'es'}${view.kind==='collection'?' in '+esc(view.col.name):''}</span></div>${grid(res)}</main>`;
+      <span class="where">“${esc(term)}”</span><span class="count">${res.length} comic${res.length===1?'':'s'}${view.kind==='collection'?' in '+esc(view.col.name):''}</span></div>${grid(res,view.kind==='collection'?view.col.box:null)}</main>`;
     return;
   }
   if(view.kind==='collection'){
     const col=view.col;
     app.innerHTML=`<main><div class="backbar"><button class="btn" onclick="goHome()">← Collections</button>
-      <span class="where">${esc(col.name)}</span><span class="count">${col.items.length} entries · ~${col.items.reduce((a,e)=>a+(e.est_issues||1),0)} issues</span>
+      <span class="where">${esc(col.name)}</span><span class="count">${col.items.length} comics · ~${col.items.reduce((a,g)=>a+g.est_issues,0)} issues</span>
       <select onchange="sortMode=this.value;render()">
         ${[['series','Series A–Z'],['publisher','Publisher'],['box','Box'],['biggest','Biggest run']].map(([v,l])=>`<option value="${v}"${sortMode===v?' selected':''}>${l}</option>`).join('')}
-      </select></div>${grid(col.items)}</main>`;
+      </select></div>${grid(col.items,col.box)}</main>`;
     return;
   }
-  const spot=['Watchmen','Batman-The Dark Knight','Crisis on Infinite Earths','Marvel Super Heroes Secret Wars','ROM','The New Teen Titans (1984)','Wolverine (four issue limited series)','Swamp Thing Annual']
-    .map(n=>E.find(e=>e.series_clean.startsWith(n.split(' (')[0]))).filter(Boolean);
+  const spot=['Watchmen','Batman-The Dark Knight','Crisis on Infinite Earths','Marvel Super Heroes Secret Wars','ROM','The New Teen Titans']
+    .map(n=>G.find(g=>g.title.startsWith(n))).filter(Boolean);
   app.innerHTML=`
   <header><h1>Comic <span>Collection</span></h1>
   <div class="sub">Five long boxes of mostly mid-80s gold — tap a collection to flip through it.</div>
   <div class="stats">
-    <div class="stat"><b>${E.length}</b><small>Entries</small></div>
+    <div class="stat"><b>${G.length}</b><small>Comics</small></div>
     <div class="stat"><b>~${totalIssues.toLocaleString()}</b><small>Issues</small></div>
+    <div class="stat"><b>${totalHoldings}</b><small>Holdings</small></div>
     <div class="stat"><b>5</b><small>Boxes</small></div>
     <div class="stat"><b>${byPub('Marvel').length}</b><small>Marvel</small></div>
     <div class="stat"><b>${byPub('DC').length}</b><small>DC</small></div>
   </div></header>
   <main>
-    <h2>Spotlight</h2><div class="spot">${spot.map(e=>`<button onclick="openDetail(${e.id})"><img src="${C[e.id]||''}" alt=""><small>${esc(e.series_clean)} #${esc(e.issues)}</small></button>`).join('')}</div>
+    <h2>Spotlight</h2><div class="spot">${spot.map(g=>`<button onclick="openDetail(${g.id})"><img src="${C[g.cover_id]||''}" alt=""><small>${esc(g.title)} #${esc(g.issues_summary)}</small></button>`).join('')}</div>
     <h2>Collections</h2>
     <div class="tiles">${COLLECTIONS.map(c=>`<button class="tile" onclick="openCollection('${c.key}')">
       <div class="name">${esc(c.name)}</div>
-      <div class="count">${c.items.length} entries · ~${c.items.reduce((a,e)=>a+(e.est_issues||1),0)} issues</div>
-      <div class="thumbs">${c.items.slice(0,4).map(e=>`<img loading="lazy" src="${C[e.id]||''}" alt="">`).join('')}</div>
+      <div class="count">${c.items.length} comics · ~${c.items.reduce((a,g)=>a+g.est_issues,0)} issues</div>
+      <div class="thumbs">${c.items.slice(0,4).map(g=>`<img loading="lazy" src="${C[g.cover_id]||''}" alt="">`).join('')}</div>
     </button>`).join('')}</div>
   </main>`;
 }
+function parseIssues(s){const out=[];for(const part of String(s).split(',')){const p=part.trim(),m=p.match(/^(\d+)-(\d+)$/);if(m)for(let i=+m[1];i<=+m[2];i++)out.push(i);else if(/^\d+$/.test(p))out.push(+p);}return out;}
+const BOXCOLORS={1:'#e8b93c',2:'#4cc38a',3:'#5b8def',4:'#e5484d',5:'#9e6bdf'};
+function issueMap(g){
+  const map=new Map();
+  for(const h of g.holdings)for(const n of parseIssues(h.issues)){if(!map.has(n))map.set(n,[]);map.get(n).push(h.box);}
+  if(!map.size||map.size>90)return '';
+  const nums=[...map.keys()].sort((a,b)=>a-b);
+  return `<h3>Issue map</h3><div class="issuemap">${nums.map(n=>`<span class="chip" title="#${n} — Box ${map.get(n).join(', Box ')}" style="background:${BOXCOLORS[map.get(n)[0]]}">${n}${map.get(n).length>1?'×'+map.get(n).length:''}</span>`).join('')}</div>
+  <div class="legend">${g.boxes.map(b=>`<span><i style="background:${BOXCOLORS[b]}"></i>Box ${b}</span>`).join('')}</div>`;
+}
 function renderDetail(){
-  const e=E.find(x=>x.id===view.id); if(!e){goHome();return;}
-  const pool=view.pool||E, idx=pool.findIndex(x=>x.id===e.id);
+  const g=G.find(x=>x.id===view.id); if(!g){goHome();return;}
+  const pool=view.pool||G, idx=pool.findIndex(x=>x.id===g.id);
   const prev=pool[idx-1], next=pool[idx+1];
   app.innerHTML=`<main><div class="backbar"><button class="btn" onclick="backFromDetail()">← ${esc(view.backLabel||'Back')}</button>
     ${prev?`<button class="btn" onclick="openDetail(${prev.id},true)">‹ Prev</button>`:''}
     ${next?`<button class="btn" onclick="openDetail(${next.id},true)">Next ›</button>`:''}</div>
-  <div class="detail"><img src="${C[e.id]||''}" alt="${esc(e.series_clean)} cover">
-  <div><h2>${esc(e.series_clean)}</h2>
-    <span class="badge ${esc(e.publisher)}">${esc(e.publisher)}</span>
+  <div class="detail"><img src="${C[g.cover_id]||''}" alt="${esc(g.title)} cover">
+  <div><h2>${esc(g.title)}</h2>
+    <span class="badge ${esc(g.publisher)}">${esc(g.publisher)}</span> ${g.boxes.map(b=>`<span class="badge">Box ${b}</span>`).join(' ')}
     <dl class="kv">
-      <dt>Issues</dt><dd>#${esc(e.issues)}</dd>
-      <dt>Box</dt><dd>${e.box}</dd>
-      <dt>Copies</dt><dd>${e.qty||1}</dd>
-      <dt>Est. issues</dt><dd>${e.est_issues||1}</dd>
-      <dt>Publisher</dt><dd>${esc(e.publisher)} <small style="color:var(--muted)">(as listed in spreadsheet)</small></dd>
+      <dt>Issues owned</dt><dd>#${esc(g.issues_summary)} (${g.unique_issues} unique, ~${g.est_issues} counting duplicates)</dd>
+      <dt>Publisher</dt><dd>${esc(g.publisher)}${g.publisher_listed.join()!==g.publisher?' <small style="color:var(--muted)">(listed as '+esc(g.publisher_listed.join(', '))+' in spreadsheet)</small>':''}</dd>
     </dl>
-    ${e.notes?`<div class="notes"><b>Notes:</b> ${esc(e.notes)}</div>`:''}
-    <p style="color:var(--muted)">${(e.est_issues||1)>1?'Cover shown: first issue of the run.':''}
-    ${e.cover_source_url?` <a href="${esc(e.cover_source_url)}" target="_blank" rel="noopener">Cover source</a>`:''}</p>
+    <h3>Where they live</h3>
+    <table class="holdings"><thead><tr><th>Issues</th><th>Box</th><th>Copies</th><th></th></tr></thead><tbody>
+    ${g.holdings.map(h=>`<tr><td>#${esc(h.issues)}</td><td><span class="badge" style="background:${BOXCOLORS[h.box]};color:#111">Box ${h.box}</span></td><td>${h.qty}</td>
+      <td>${h.descriptor?esc(h.descriptor):''}${h.descriptor&&h.notes?' · ':''}${h.notes?esc(h.notes):''}</td></tr>`).join('')}
+    </tbody></table>
+    ${issueMap(g)}
+    <p style="color:var(--muted)">Cover shown: representative first issue.
+    ${g.cover_source_url?` <a href="${esc(g.cover_source_url)}" target="_blank" rel="noopener">Cover source</a>`:''}</p>
   </div></div></main>`;
   window.scrollTo(0,0);
 }
@@ -182,13 +198,13 @@ function clearSearch(){q.value='';render();}
 function openDetail(id,keep){
   if(!keep){savedScroll=window.scrollY;
     const term=q.value.trim();
-    const pool=term?(view.kind==='collection'?view.col.items:E).filter(e=>matches(e,term)):(view.kind==='collection'?view.col.items:E);
+    const pool=term?(view.kind==='collection'?view.col.items:G).filter(g=>matches(g,term)):(view.kind==='collection'?view.col.items:G);
     view={kind:'detail',id,pool,backLabel:term?'Search results':(view.kind==='collection'?view.col.name:'Collections'),prev:view};
   } else view.id=id;
   render();
 }
 function backFromDetail(){view=view.prev||{kind:'home'};render();window.scrollTo(0,savedScroll);}
-document.getElementById('randomBtn').onclick=()=>{q.value='';view={kind:'home'};openDetail(E[Math.floor(Math.random()*E.length)].id);};
+document.getElementById('randomBtn').onclick=()=>{q.value='';view={kind:'home'};openDetail(G[Math.floor(Math.random()*G.length)].id);};
 q.addEventListener('input',()=>{if(view.kind==='detail')view={kind:'home'};render();});
 document.addEventListener('keydown',e=>{
   if(e.key==='/'&&document.activeElement!==q){e.preventDefault();q.focus();}

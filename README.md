@@ -1,7 +1,7 @@
 # Comic Collection
 
-A visual, searchable browser for a 353-entry comic book collection
-(~1,294 individual issues across 5 long boxes, mostly mid-1980s Marvel and DC,
+A visual, searchable browser for a 295-title comic book collection (353 holdings,
+~1,294 individual issues across 5 long boxes, mostly mid-1980s Marvel and DC,
 plus Star / Eclipse / Epic and other indies).
 
 ## Use it
@@ -18,21 +18,23 @@ Open `index.html` in a browser, or deploy the folder as a static site
 ## Layout
 
 - `index.html` — the whole app (vanilla HTML/CSS/JS, no dependencies)
-- `assets/data.js` — the 353 entries (`window.ENTRIES`)
+- `assets/data.js` — the 295 grouped titles (`window.GROUPS`)
 - `assets/covers-*.js` — cover art for every entry as base64 data URIs
   (`window.COVERS[id]`), chunked so no single file is huge; this keeps the
   site fully static with no image hosting. Cover shown is the representative
   first issue of each run.
-- `data/entries.json` — same entries as plain JSON
+- `data/groups.json` — grouped titles as plain JSON; `data/entries.json` — the original 353 holdings
 - `data/comic-collection.csv` — the original spreadsheet as CSV
 - `scripts/` — the Python used to scrape the spreadsheet and hunt down,
   validate, and fix the cover images (`fetch_covers.py`, `download_covers.py`,
-  `fix_covers.py`)
+  `fix_covers.py`, `group_entries.py`)
 
 ## Data notes
 
-- One entry per spreadsheet row; issue ranges (e.g. ROM 1–75) stay as one card
-  with an estimated individual-issue count.
+- One card per comic title: spreadsheet rows for the same title split across
+  boxes are grouped (295 titles from 353 holdings), and the detail page calls
+  out each holding separately — issues, box, copies, notes — with a colour-coded
+  issue map showing which box each issue lives in.
 - Publisher is shown as listed in the spreadsheet — including its two known
   quirks: Punisher (1985) under DC and Crisis on Infinite Earths under Marvel.
 - The Secret Wars run was normalized to 1–12 (the spreadsheet cell had been
