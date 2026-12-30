@@ -116,6 +116,14 @@ footer{color:var(--muted);text-align:center;padding:24px;font-size:13px}
 .rangelabels2 b{color:var(--text)}
 .rangelabels2 .rl{position:absolute;left:0}.rangelabels2 .rr{position:absolute;right:0;text-align:right}
 .rangelabels2 .rm{position:absolute;transform:translateX(-50%);text-align:center}
+
+.trendrow{display:grid;grid-template-columns:52px 1fr auto;gap:14px;align-items:center;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid #23232d;color:var(--text);font:inherit;padding:14px 0;cursor:pointer}
+.trendrow:last-of-type{border-bottom:0}
+.trendrow img{width:52px;aspect-ratio:2/3;object-fit:cover;border-radius:6px;box-shadow:0 6px 16px rgba(0,0,0,.5)}
+.trendrow .tt{font-weight:700}
+.trendrow .tw{color:var(--muted);font-size:14px;margin-top:2px}
+.dirbadge{font-weight:800;font-size:14px;padding:6px 11px;border-radius:999px;white-space:nowrap}
+.dirbadge.up{background:#12351f;color:#4cc38a}.dirbadge.hot{background:#3d1a10;color:#ff8a5c}.dirbadge.down{background:#2a2438;color:#b49ae0}
 </style>
 </head>
 <body>
@@ -342,12 +350,17 @@ function renderValuation(){
   <h2>Titles by value</h2>
   ${buckets.map(([a,b],i)=>`<div class="barrow"><span>${b>1e8?'$80+':'$'+a+'–'+b}</span><span class="bar"><i style="width:${hist[i]/histMax*100}%"></i></span><b>${hist[i]}</b></div>`).join('')}</div>
   <div class="panel"><h2 style="margin-top:0">Trending</h2>
-  <p>🔥 <b>Secret Wars spiking</b> on Avengers: Doomsday — #8 +30% in a month (~$361 CAD). Spike prices; retracement risk.</p>
-  <p>📈 <b>Wolverine #1</b> rising (~$167 CAD). Star toy tie-ins (Thundercats, MOTU) outperforming DC/Epic launches.</p>
-  <p>📉 <b>Copper Age overall</b> softening late 2026 after a modest recovery. X-Factor #5/#6 and Frank Miller books cooling.</p>
-  <p style="color:var(--muted)">Sources: <a href="https://gocollect.com/blog/cpi-2025-year-in-review" target="_blank" rel="noopener">GoCollect CPI 2025</a> ·
-  <a href="https://gocollect.com/blog/collectible-price-index-review-late-november-2026" target="_blank" rel="noopener">CPI late Nov 2026</a> ·
-  PriceCharting sold aggregates, Dec 2026.</p></div></main>`;
+  ${[
+    [118,263,'hot','▲ +30%','Secret Wars #8','Black suit spiking on Avengers: Doomsday — retracement risk'],
+    [284,289,'up','▲ rising','Wolverine #1 (1982)','Steady climb, ~$167 CAD raw'],
+    [268,339,'up','▲ strong','Star toy tie-ins','Thundercats / MOTU beating DC & Epic launches'],
+    [288,298,'down','▼ cooling','X-Factor #5–6','Post-Apocalypse hype fading'],
+    [29,85,'down','▼ cooling','Frank Miller books','December spike already retracing'],
+  ].map(([id,cov,cls,badge,title,why])=>`<button class="trendrow" onclick="openDetail(${id})">
+    <img loading="lazy" src="${C[cov]||''}" alt=""><span><span class="tt">${title}</span><div class="tw">${why}</div></span>
+    <span class="dirbadge ${cls}">${badge}</span></button>`).join('')}
+  <p style="color:var(--muted);font-size:14px;margin:14px 0 0">Market backdrop: Copper Age index −5.3% in 2025, modest 2026 recovery, softening late 2026.
+  <a href="https://gocollect.com/blog/cpi-2025-year-in-review" target="_blank" rel="noopener">GoCollect CPI</a> · PriceCharting sold data, Dec 2026.</p></div></main>`;
 }
 
 let savedScroll=0;
