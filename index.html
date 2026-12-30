@@ -92,6 +92,12 @@ footer{color:var(--muted);text-align:center;padding:24px;font-size:13px}
 .keyrow .knote{color:var(--muted);font-size:14px;text-align:right}
 .factcard .kv{grid-template-columns:128px 1fr;align-items:baseline;margin:4px 0 8px}
 @media(max-width:640px){.factcard .kv{grid-template-columns:108px 1fr}}
+
+.keyrow{display:grid;grid-template-columns:1fr auto;gap:4px 14px;align-items:start}
+.keyrow .kleft{min-width:0}
+.keyrow .knote{display:block;text-align:left;font-size:13px;margin-top:2px}
+.keyrow .kright{text-align:right;white-space:nowrap}
+.keyrow .kright a{display:block;font-size:13px;margin-top:2px}
 </style>
 </head>
 <body>
@@ -253,7 +259,7 @@ function renderDetail(){
   </div>
   ${v?`<div class="factcard"><h3>Value · raw, CAD</h3>
     <div class="bigvalue">${money(v.value_mid)} <small style="font-size:15px;color:var(--muted);font-weight:600">likely ${money(v.value_low)} – ${money(v.value_high)} by condition</small></div>
-    ${v.keys.map(k=>`<div class="keyrow"><span>Key issue <b>#${k.issue}</b> ≈ <b>${money(k.mid)}</b></span><span class="knote">${k.note?esc(k.note)+' · ':''}<a href="${esc(k.source)}" target="_blank" rel="noopener">source</a></span></div>`).join('')}
+    ${v.keys.map(k=>`<div class="keyrow"><span class="kleft">Key issue <b>#${k.issue}</b>${k.note?`<span class="knote">${esc(k.note)}</span>`:''}</span><span class="kright"><b>${money(k.mid)}</b><a href="${esc(k.source)}" target="_blank" rel="noopener">source</a></span></div>`).join('')}
   </div>`:''}
   <div class="factcard"><h3>Where they live</h3>
     ${g.holdings.map(h=>`<div class="holdingrow"><span><b>#${esc(h.issues)}</b>${h.qty>1?' ×'+h.qty+' copies':''}
